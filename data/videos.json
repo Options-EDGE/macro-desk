@@ -1,5 +1,126 @@
 [
   {
+    "id": "kZuYeAxr6Z4",
+    "title": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-12T16:45:52Z",
+    "live": "none",
+    "minutes": 145.8,
+    "thumbnail": "https://i.ytimg.com/vi/kZuYeAxr6Z4/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=kZuYeAxr6Z4",
+    "notes": {
+      "headline": "US averts shutdown as oil drops to August lows and markets rebound",
+      "summary": "Congress passed a bipartisan stopgap bill to keep the US government funded through March 19th, removing an immediate fiscal risk as world leaders gather for the G-20 summit in Miami focusing on AI, trade, and energy. Equity markets recovered from a sharp selloff with the S&P 500 and Nasdaq closing higher, while crude plunged 6% to August lows amid risk aversion. Falling fuel costs provided a boost to airlines and cruise operators, even as investors digest tech export controls, corporate AI adoption, and geopolitical friction.",
+      "key_takeaways": [
+        "US government shutdown averted through March 19 via a bipartisan stopgap funding measure.",
+        "Oil prices fell 6% to August lows (WTI at $77/bbl, Brent below $85/bbl), boosting airline and cruise stocks.",
+        "US equities rebounded from a broad selloff, with the Nasdaq and S&P 500 ending higher.",
+        "G-20 summit in Miami focuses on US-China trade, tariffs, export controls, and AI innovation.",
+        "Nvidia is shifting to a chip-leasing model with physical inspections to prevent illegal diversion to China.",
+        "Nasdaq CEO highlighted AI-driven fraud detection to address a $500 billion global issue."
+      ],
+      "macro": [
+        "US government shutdown averted with stopgap funding through March 19.",
+        "G-20 summit agenda emphasizes AI innovation, energy supply chains, regulatory burdens, and US-China trade/tariffs.",
+        "Energy Secretary Chris Wright expects gasoline and diesel prices to decline as refinery capacity ramps up.",
+        "Geopolitical risks persist around Russia-Ukraine, a factory blast in Serbia, and tensions involving Iran."
+      ],
+      "priced_in": [
+        "Fed 25 bps rate hike viewed as already baked into market expectations.",
+        "Markets pricing in lower fuel costs for transportation and travel sectors.",
+        "Caution priced in regarding G-20 trade negotiations and export policy shifts."
+      ],
+      "fundamentals": [
+        "Crude prices slid 6% to August lows on demand worries and risk aversion, though physical supply remains tight.",
+        "Nvidia implementing chip safeguards and shift to leasing model to maintain ownership control against smuggling.",
+        "Accenture seeing rapid growth from AI project demand, while MediaTek faces margin scrutiny on custom hyperscaler chips.",
+        "BYD expanding global footprint with localized manufacturing amid intense domestic price competition.",
+        "Porsche realigning strategy toward higher-margin internal combustion and hybrid models."
+      ],
+      "assets": [
+        {
+          "asset": "Oil",
+          "bias": "bearish",
+          "view": "Prices fell 6% to August lows due to global market risk aversion and demand concerns.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Other: Airline and Cruise Stocks",
+          "bias": "bullish",
+          "view": "Rallied on the prospect of lower fuel costs boosting profitability.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Nasdaq",
+          "bias": "bullish",
+          "view": "Recovered from a broad selloff to end the week in the green.",
+          "source": "anchors"
+        },
+        {
+          "asset": "S&P 500",
+          "bias": "bullish",
+          "view": "Rebounded into the green, though tracking toward a fourth consecutive monthly decline.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Christina Ruffini",
+          "role": "Bloomberg News White House and National Security Editor",
+          "key_view": "G-20 summit focus is on bilateral meetings and managing complex trade dynamics with China."
+        },
+        {
+          "name": "Mike Shepard",
+          "role": "Bloomberg News Senior Editor for Technology & Strategic Industries",
+          "key_view": "Nvidia's new chip leasing model and physical inspections aim to prevent illegal exports to China."
+        },
+        {
+          "name": "Mario Parker",
+          "role": "Managing Editor for US Economy & Government, Bloomberg News",
+          "key_view": "G-20 discussions will prioritize trade and export controls, with China as the primary focus for US and EU leaders."
+        },
+        {
+          "name": "Tim Craighead",
+          "role": "Global Chief Content Officer, Bloomberg Intelligence",
+          "key_view": "AI integration is a key growth driver for Accenture but poses a margin challenge for MediaTek."
+        },
+        {
+          "name": "Adena Friedman",
+          "role": "Chair & CEO, Nasdaq",
+          "key_view": "AI and data sharing under frameworks like the Patriot Act are essential to fight the $500B global fraud problem."
+        },
+        {
+          "name": "Sadek Wahba",
+          "role": "Chairman, I Squared Capital",
+          "key_view": "Digital infrastructure is in a supercycle that demands a long-term investment horizon despite volatility."
+        },
+        {
+          "name": "Barry Ritholtz",
+          "role": "Co-Founder & CIO, Ritholtz Wealth Management",
+          "key_view": "Markets are digesting volatility and the primary risk is cyber and AI vulnerability rather than Fed policy."
+        },
+        {
+          "name": "Chris Wright",
+          "role": "Energy Secretary",
+          "key_view": "Refinery capacity is improving, which is helping to lower gasoline and diesel prices despite tight supply."
+        }
+      ],
+      "catalysts": [
+        "G-20 Summit in Miami (Dec 12-13)",
+        "Louisiana runoff elections (Dec 12)",
+        "Senate hearing with Howard Lutnick (next week)",
+        "New Congress session starting January 3",
+        "US government funding expiration (March 19)"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 146,
+      "partial": false
+    },
+    "model": "gemini-3.8-flash",
+    "manual": true,
+    "processed_at": "2026-12-13T22:50:33Z"
+  },
+  {
     "id": "yI6NRbrG-KY",
     "title": "Lawmakers Race to Beat Funding Deadline",
     "channel": "Bloomberg Television",
