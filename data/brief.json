@@ -1,48 +1,46 @@
 {
-  "narrative": "US equity markets rebounded into positive territory as the Nasdaq 100 and S&P 500 were lifted by strong AI and semiconductor hardware momentum alongside lower input costs. In contrast, crude oil plunged over 6% to August lows—with Brent dropping to $84.51 per barrel and WTI to $77—pressured by recovering global supplies and demand concerns. A US government shutdown was averted with a bipartisan stopgap funding measure extending through March 19. On monetary policy, anchors noted that Fed Governor Waller signaled the need for two to three additional rate hikes in 2027, pushing January rate hike pricing to 75%. Meanwhile, geopolitical focus centers on the G-20 summit in Miami, US military operations in the Strait of Hormuz, and proposed Russia-Ukraine holiday ceasefire dates.",
+  "narrative": "US equity markets staged a rebound led by artificial intelligence and semiconductor shares even as hawkish remarks from Federal Reserve Governor Christopher Waller raised January rate hike odds to 75%. Waller signaled the potential need for two to three additional rate increases in 2027 to keep inflation in check, anchoring the 2-year Treasury yield near 4.759%. Concurrently, crude oil tumbled over 6% to August lows on recovering global supply and demand worries, providing margin relief to transport and consumer sectors. Geopolitical and regulatory scrutiny remains intense around US-China advanced technology controls, with Commerce Secretary Howard Lutnick set to testify over Nvidia chip leakage. Meanwhile, a US government shutdown was averted through a March 19 funding extension as G20 leaders convened in Miami to address global GDP growth.",
   "regime": "mixed",
   "assets": {
     "Nasdaq": {
-      "bias": "bullish",
-      "why": "Anchors reported the index rallied 1.3% as semiconductor and AI hardware demand rebounded, offsetting hawkish rate commentary."
+      "bias": "mixed",
+      "why": "Anchors reported a 1.3% rebound driven by mega-cap tech and semiconductor demand, but Representative Mike Quigley and Nicholas Burns warned that mounting legislative scrutiny over chip leaks to China presents regulatory downside."
     },
     "S&P 500": {
       "bias": "bullish",
-      "why": "Anchors highlighted the index recovered into the green, bolstered by mega-cap technology resilience and easing fuel and energy costs."
+      "why": "Anchors highlighted a rebound supported by tech performance and lower fuel input costs, with Neil Bradley emphasizing macro growth as the primary equity driver despite JD Vance's warnings on corporate margin pressures."
     },
     "Gold": {
       "bias": "neutral",
-      "why": "Gold was not covered in the provided notes."
+      "why": "Gold was not discussed in the provided notes."
     },
     "Oil": {
       "bias": "bearish",
-      "why": "Anchors reported Brent crude tumbled over 6% to $84.51 per barrel and WTI dropped to $77, hitting August lows on demand worries and recovering global supply."
+      "why": "Prices dropped over 6% to August lows—with Brent falling below $85/bbl and WTI to $77/bbl—as anchors cited global demand concerns and supply returning near pre-crisis levels."
     }
   },
   "priced_in": [
-    "A 75% probability of a January Fed rate hike, with market pricing reflecting three rate increases across 2027",
-    "Averted US government shutdown with stopgap funding in place through March 19",
-    "Lower fuel and energy input costs benefiting transportation and travel sectors, including a projected 5% drop in electricity prices",
-    "Anticipation of decelerating earnings growth rates across the AI infrastructure sector",
-    "Caution regarding G-20 trade negotiations, tariffs, and export controls"
+    "A 75% market-implied probability of a January Fed rate hike, up from 70% following Governor Waller's remarks",
+    "Consensus anticipation of at least one additional Fed rate hike in Q1, with markets digesting up to three hikes across 2027",
+    "Resolution of the US government shutdown via a stopgap funding extension through March 19",
+    "Lower operational fuel costs for travel sectors and a projected 5% near-term decline in electricity prices",
+    "Limited trade deliverables from the Miami G20 summit alongside elevated regulatory scrutiny on AI exports"
   ],
   "debates": [
-    "Fed Governor Waller's signaling of 2-3 additional rate hikes in 2027 versus market absorption of higher-for-longer policy amid persistent inflation",
-    "Crude market direction: recovering global supplies and demand worries pulling prices to August lows versus physical market tightness and Middle East disruption risks",
-    "The durability and compliance of the proposed Russia-Ukraine holiday ceasefire",
-    "Booming AI hardware revenues (Broadcom raising its 2027 outlook to $125 billion) versus investor scrutiny over hyperscaler margins, capex returns, and export restrictions"
+    "Fed rate path: Fed Governor Christopher Waller advocates for two to three rate hikes in 2027, whereas Mastercard's Michelle Meyer expects only one hike in Q1 without a sustained cycle",
+    "Corporate margins: Neil Bradley argues economic growth will sustain equity performance, while VP JD Vance urges corporate executives to share profits with domestic workers rather than prioritizing capital returns",
+    "AI hardware durability: Broadcom raised its 2027 AI semiconductor guidance to $125 billion, but legislative pushes and export controls threaten Nvidia overseas deployments and server partners like Dell"
   ],
   "watch_next": [
-    "G-20 Summit in Miami (Dec 12-13)",
-    "Louisiana runoff elections (Dec 12)",
-    "Central bank rate decisions from the ECB, BOE, and BOJ next week",
-    "Senate confirmation hearing with Howard Lutnick next week",
+    "Commerce Secretary Howard Lutnick's testimony before the Senate Banking Committee regarding Nvidia chip leaks",
+    "Central bank rate decisions from the ECB, BOE, and BOJ",
     "US retail sales and PPI inflation reports",
-    "Upcoming corporate earnings from Nike, Micron, and Oracle",
-    "Russia-Ukraine holiday ceasefire dates (Dec 31-Jan 2 and Jan 6-Jan 8)"
+    "Corporate earnings reports from Nike, Micron, and Oracle",
+    "Proposed Russia-Ukraine holiday ceasefire windows (Dec 31-Jan 2 and Jan 6-Jan 8)"
   ],
-  "generated_at": "2026-12-13T22:50:51Z",
+  "generated_at": "2026-12-13T22:53:57Z",
   "based_on": [
+    "rjWceZ_Wnbs",
     "kZuYeAxr6Z4",
     "yI6NRbrG-KY",
     "lgAbTpDiulw"

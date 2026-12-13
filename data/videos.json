@@ -1,5 +1,144 @@
 [
   {
+    "id": "rjWceZ_Wnbs",
+    "title": "G20 in Miami, Lutnick in the Hot Seat",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-13T16:36:06Z",
+    "live": "none",
+    "minutes": 145.6,
+    "thumbnail": "https://i.ytimg.com/vi/rjWceZ_Wnbs/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=rjWceZ_Wnbs",
+    "notes": {
+      "headline": "G20 in Miami focuses on growth as Waller signals more rate hikes",
+      "summary": "The G20 summit in Miami took center stage alongside hawkish policy signals, as Fed Governor Christopher Waller projected two to three additional rate hikes in 2027 to fight persistent inflation. High-stakes discussions in Miami focused on economic growth, trade pacts, and strained US-China relations, marked by Vice President JD Vance signaling a shift away from globalism toward domestic worker focus. Markets also digested national security concerns surrounding advanced semiconductor export controls, with Commerce Secretary Howard Lutnick set to testify on Nvidia AI chip leaks to China.",
+      "key_takeaways": [
+        "Fed Governor Christopher Waller indicated the Fed needs to hike rates two to three more times in 2027.",
+        "Market-implied odds for a January Fed rate hike jumped from 70% to 75% following Waller's remarks.",
+        "Commerce Secretary Howard Lutnick faces a Senate Banking Committee hearing regarding Nvidia AI chip exports and leaks to China.",
+        "VP JD Vance told corporate executives that the era of globalism is over, urging CEOs to share wealth with domestic workers.",
+        "G20 leaders in Miami focused heavily on boosting global GDP growth, energy security, and AI infrastructure.",
+        "Mastercard Economics Institute projected lower inflation and global GDP growth rebounding to 3.5% in 2027 from 3.2% in 2026.",
+        "Canada and India secured trade and defense pacts to lower bilateral tariffs.",
+        "Rep. Mike Quigley warned that Nvidia chip leaks found in Chinese satellites and Ukrainian drones mark a serious intelligence failure."
+      ],
+      "macro": [
+        "Fed Governor Waller maintains a hawkish outlook, calling for 2-3 more rate hikes in 2027 to ensure inflation remains down.",
+        "Mastercard Economics Institute forecasts global GDP growth of 3.5% in 2027, up from 3.2% in 2026, alongside easing inflation.",
+        "US-China friction persists over AI export controls, intellectual property theft, and pressure on third parties to curb Chinese trade.",
+        "Geopolitical risks remain elevated across Ukraine and the Middle East, alongside ongoing US economic pressure on Cuba and Venezuela."
+      ],
+      "priced_in": [
+        "Market pricing for a January Fed rate hike rose to 75% from 70% after Waller's remarks.",
+        "Market consensus anticipates at least one additional Fed rate hike in Q1.",
+        "Investors are factoring in limited concrete trade deliverables from the Miami G20 summit while pricing in rising regulatory scrutiny on AI chip exports."
+      ],
+      "fundamentals": [
+        "Nvidia faces mounting legislative scrutiny and potential sales restrictions following reported chip leaks into Chinese equipment.",
+        "Corporate spending on cybersecurity tools expanded by 30% year-over-year across the last three quarters.",
+        "AI investments are driving corporate GDP contributions and inflating commercial/residential real estate rents in San Francisco.",
+        "Venezuela is overhauling legal frameworks to attract foreign investment into oil and mining."
+      ],
+      "assets": [
+        {
+          "asset": "Rates",
+          "bias": "bullish",
+          "view": "Rates are poised to rise as the Fed may need to execute two to three additional hikes in 2027 to tame inflation.",
+          "source": "Christopher Waller, Federal Reserve Governor"
+        },
+        {
+          "asset": "Rates",
+          "bias": "bullish",
+          "view": "The Fed is expected to hike once more in Q1, though a sustained tightening cycle remains unlikely.",
+          "source": "Michelle Meyer, Mastercard Economics Institute"
+        },
+        {
+          "asset": "S&P 500",
+          "bias": "bullish",
+          "view": "Faster macroeconomic growth remains the primary catalyst for equity performance and resolving wage inequality.",
+          "source": "Neil Bradley, US Chamber of Commerce"
+        },
+        {
+          "asset": "Other: Semiconductors",
+          "bias": "bearish",
+          "view": "Legislative pushes to curb advanced chip exports to China create downside headwinds for semiconductor producers.",
+          "source": "Nicholas Burns, Harvard Kennedy School"
+        },
+        {
+          "asset": "Nasdaq",
+          "bias": "bearish",
+          "view": "Escalating national security scrutiny over tech leaks to China threatens major tech valuations with tighter regulations.",
+          "source": "Mike Quigley, US Representative"
+        },
+        {
+          "asset": "Other: US Equities",
+          "bias": "mixed",
+          "view": "Administration demands for domestic wealth sharing and worker prioritization may constrain corporate profit margins.",
+          "source": "JD Vance, US Vice President"
+        },
+        {
+          "asset": "Oil",
+          "bias": "bullish",
+          "view": "Legal overhauls in Venezuela aim to unlock fresh capital and revitalize energy production post-Maduro.",
+          "source": "Alex Vasquez, Bloomberg"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Christopher Waller",
+          "role": "Federal Reserve Governor",
+          "key_view": "Two to three more rate hikes in 2027 are necessary to cement persistent inflation declines."
+        },
+        {
+          "name": "Michelle Meyer",
+          "role": "Chief Economist, Mastercard Economics Institute",
+          "key_view": "The global economy remains resilient, with growth projected to accelerate to 3.5% in 2027 supported by AI adoption."
+        },
+        {
+          "name": "JD Vance",
+          "role": "US Vice President",
+          "key_view": "Globalism has concluded, and corporate leadership must prioritize domestic workers to prevent political backlash."
+        },
+        {
+          "name": "Howard Lutnick",
+          "role": "US Commerce Secretary",
+          "key_view": "Facing congressional scrutiny over advanced semiconductor export enforcement and Nvidia supply chain leaks."
+        },
+        {
+          "name": "Mike Quigley",
+          "role": "Democratic Congressman from Illinois, House Intelligence Committee",
+          "key_view": "Semiconductor leaks to China represent a profound national security failure requiring an independent inquiry."
+        },
+        {
+          "name": "Neil Bradley",
+          "role": "Executive Vice President, US Chamber of Commerce",
+          "key_view": "Permitting reform, infrastructure expansion, and accelerating GDP growth above 3% are critical to solving worker inequality."
+        },
+        {
+          "name": "Nicholas Burns",
+          "role": "Professor of Diplomacy & International Relations, Harvard Kennedy School",
+          "key_view": "Sino-American relations continue to deteriorate under the weight of technology theft and pending trade controls."
+        },
+        {
+          "name": "Daniel Tannebaum",
+          "role": "Global Head of Geostrategy Practice, Oliver Wyman",
+          "key_view": "Geopolitical friction and trade disruptions have created a structural baseline of instability not yet fully priced in."
+        }
+      ],
+      "catalysts": [
+        "G20 Leaders Summit in Miami",
+        "Commerce Secretary Howard Lutnick's testimony before the Senate Banking Committee on Thursday",
+        "House and Senate votes on advanced AI semiconductor export controls",
+        "White House panel hearing regarding Federal Reserve independence"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 146,
+      "partial": false
+    },
+    "model": "gemini-3.8-flash",
+    "manual": true,
+    "processed_at": "2026-12-13T22:53:39Z"
+  },
+  {
     "id": "kZuYeAxr6Z4",
     "title": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
     "channel": "Bloomberg Television",
