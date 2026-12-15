@@ -1,5 +1,161 @@
 [
   {
+    "id": "3z1-JTUNnO8",
+    "title": "Bloomberg Surveillance 12/15/2026",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-15T16:39:41Z",
+    "live": "none",
+    "minutes": 144.3,
+    "thumbnail": "https://i.ytimg.com/vi/3z1-JTUNnO8/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=3z1-JTUNnO8",
+    "notes": {
+      "headline": "Markets weigh AI debt and tech momentum against mixed PPI data and Fed policy",
+      "summary": "Equity markets showed resilience supported by strong tech earnings from Oracle and continued AI infrastructure investments, even as high capital expenditure drives surging corporate debt issuance. Latest US PPI data revealed headline prices falling 0.1% month-over-month while core rose 0.4%, complicating the inflation narrative and keeping the Federal Reserve's policy path uncertain. Meanwhile, US-China trade tensions and restrictive semiconductor export controls continue to pose regulatory and supply chain challenges for global tech firms. Investors remain cautious as tighter financial conditions and a persistently strong US dollar test the sustainability of a soft landing.",
+      "key_takeaways": [
+        "US headline PPI fell 0.1% m/m while core PPI rose 0.4% m/m, keeping Fed policy and over-tightening risks front of mind.",
+        "Oracle's earnings beat drove cloud and AI sentiment, though concerns over capital intensity, delivery, and cash flow persist.",
+        "Corporate debt issuance is surging to fund the ongoing AI infrastructure buildout, prompting markets to discriminate across credit quality.",
+        "US export restrictions on advanced semiconductors continue to challenge US tech companies exposed to China.",
+        "The S&P 500 average forecast for next year stands at 8,600, implying roughly 20% upside.",
+        "The US dollar remains elevated, supported by resilient growth and expectations of prolonged restrictive monetary policy."
+      ],
+      "macro": [
+        "US PPI headline fell 0.1% m/m while core PPI increased 0.4% m/m.",
+        "Federal Reserve policy debate centers on whether cooling data warrants a pause or if persistent core inflation necessitates further tightening.",
+        "The yield curve remains inverted, signaling continued concerns over an economic growth slowdown.",
+        "US-China trade relations and national security export controls on advanced chips present ongoing geopolitical friction.",
+        "Resilient labor markets and US fiscal spending continue to support broader economic activity."
+      ],
+      "priced_in": [
+        "Consensus prices in a soft-landing scenario for the US economy.",
+        "Markets are balancing expectations of an imminent Fed pause against residual pricing for a January rate hike.",
+        "Bank of America fund manager survey identifies 'long US dollar' as the most crowded trade and 'long gold' as a key contrarian trade."
+      ],
+      "fundamentals": [
+        "Oracle reported cloud revenue growth that beat expectations, supported by data center build-outs, but faces delivery and cash flow scrutiny.",
+        "Nvidia is providing Amazon with flexible payment terms of up to one year for AI chips.",
+        "Cloudflare secured an $8.6 billion computing deal with a major AI company.",
+        "Anthropic is offering interest-cost subsidies for data center debt, highlighting the heavy capital intensity of the AI buildout.",
+        "Tesla assisted driving software received approval in the European Union.",
+        "BP expects significantly lower oil trading results for the third quarter of 2026."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "bullish",
+          "view": "Average forecasts point to 8,600 next year, with valuation multiple compression year-to-date extending the market cycle.",
+          "source": "Jonathan Ferro and Julian Emanuel, Evercore ISI"
+        },
+        {
+          "asset": "Nasdaq",
+          "bias": "mixed",
+          "view": "AI-driven demand supports tech valuations, but regulatory headwinds, export controls, and financing costs create volatility.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Rates",
+          "bias": "bearish",
+          "view": "Yields face upward pressure due to heavy debt issuance and the Fed maintaining a restrictive stance.",
+          "source": "Greg Peters, PGIM Credit"
+        },
+        {
+          "asset": "USD",
+          "bias": "bullish",
+          "view": "The greenback remains supported by resilient economic data and restrictive Fed monetary policy.",
+          "source": "Jayati Bharadwaj, TD Securities"
+        },
+        {
+          "asset": "Gold",
+          "bias": "neutral",
+          "view": "Positioned as a contrarian trade in surveys, while central banks adjust holdings, including Australia selling gold for the first time in 30 years.",
+          "source": "Vonnie Quinn, Bloomberg News"
+        },
+        {
+          "asset": "Oil",
+          "bias": "bearish",
+          "view": "Falling crude prices act as an economic tailwind and help ease broader inflationary pressures.",
+          "source": "Lisa Abramowicz, Bloomberg"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Julian Emanuel",
+          "role": "Chief Equity & Quantitative Strategist, Evercore ISI",
+          "key_view": "Multiple compression across tech has extended the market cycle despite churn and volatility."
+        },
+        {
+          "name": "Kelly Ann Shaw",
+          "role": "Former Senior White House Trade Advisor",
+          "key_view": "US-China leadership meetings represent critical touchpoints for stabilizing bilateral trade relations."
+        },
+        {
+          "name": "Angelo Zino",
+          "role": "Senior Equity Analyst, CFRA",
+          "key_view": "Oracle's cloud revenue is doubling, but delivery capacity and competitive threats remain hurdles."
+        },
+        {
+          "name": "Frances Donald",
+          "role": "Chief Economist, RBC",
+          "key_view": "Persistent inflation and resilient demand require the Federal Reserve to keep policy restrictive."
+        },
+        {
+          "name": "Mike Pyle",
+          "role": "Deputy Head of Portfolio Management Group, BlackRock",
+          "key_view": "Macro volatility, inflation, and shifting AI dynamics demand greater portfolio diversification."
+        },
+        {
+          "name": "Elizabeth Economy",
+          "role": "Senior Fellow, Hoover Institution",
+          "key_view": "US export controls are vital for national security and will continue restricting Chinese access to advanced tech."
+        },
+        {
+          "name": "Jayati Bharadwaj",
+          "role": "Head of FX Strategy, TD Securities",
+          "key_view": "The US dollar will stay strong as the Fed sustains its restrictive monetary stance."
+        },
+        {
+          "name": "Greg Peters",
+          "role": "Co-Chief Investment Officer, PGIM Credit",
+          "key_view": "The credit market is discriminating effectively between companies that can finance growth and those that cannot amid surging AI debt."
+        },
+        {
+          "name": "Monica DiCenso",
+          "role": "Head of Global Investment Opportunities, J.P. Morgan Private Bank",
+          "key_view": "Investors are emphasizing portfolio resilience amid market volatility and tightening conditions."
+        },
+        {
+          "name": "Jamieson Greer",
+          "role": "US Trade Representative",
+          "key_view": "The primary focus remains ensuring full execution of existing US-China trade agreements."
+        },
+        {
+          "name": "Stephanie Roth",
+          "role": "Chief Economist, Wolfe Research",
+          "key_view": "The Fed requires more definitive evidence of cooling inflation before considering a policy pause."
+        },
+        {
+          "name": "Brent Schutte",
+          "role": "Chief Investment Officer, Northwestern Mutual Wealth Management",
+          "key_view": "The risk of Fed over-tightening has grown significantly, warranting investor caution."
+        }
+      ],
+      "catalysts": [
+        "US Retail Sales data",
+        "US PMI data",
+        "Commerce Department Secretary Senate testimony",
+        "Upcoming PCE price index release",
+        "Upcoming January Federal Reserve policy meeting",
+        "G20 summit and US-China trade meetings"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 144,
+      "partial": false
+    },
+    "model": "gemini-3.8-flash",
+    "manual": true,
+    "processed_at": "2026-12-15T22:30:23Z"
+  },
+  {
     "id": "rjWceZ_Wnbs",
     "title": "G20 in Miami, Lutnick in the Hot Seat",
     "channel": "Bloomberg Television",

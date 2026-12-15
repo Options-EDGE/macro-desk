@@ -1,49 +1,49 @@
 {
-  "narrative": "US equity markets staged a rebound led by artificial intelligence and semiconductor shares even as hawkish remarks from Federal Reserve Governor Christopher Waller raised January rate hike odds to 75%. Waller signaled the potential need for two to three additional rate increases in 2027 to keep inflation in check, anchoring the 2-year Treasury yield near 4.759%. Concurrently, crude oil tumbled over 6% to August lows on recovering global supply and demand worries, providing margin relief to transport and consumer sectors. Geopolitical and regulatory scrutiny remains intense around US-China advanced technology controls, with Commerce Secretary Howard Lutnick set to testify over Nvidia chip leakage. Meanwhile, a US government shutdown was averted through a March 19 funding extension as G20 leaders convened in Miami to address global GDP growth.",
+  "narrative": "Markets are currently balancing resilient US economic growth and AI-driven corporate momentum against a hawkish Federal Reserve signaling further rate hikes. While the S&P 500 is supported by long-term growth forecasts, the tech sector faces significant headwinds from national security scrutiny, export controls, and the high capital intensity of AI infrastructure. Inflation remains a focal point, with mixed PPI data keeping the prospect of a January rate hike firmly on the table. Meanwhile, energy prices have softened, providing a tailwind for consumer-facing sectors even as geopolitical tensions persist. Overall, investors are navigating a complex environment of shifting trade policies and tightening monetary conditions.",
   "regime": "mixed",
   "assets": {
     "Nasdaq": {
       "bias": "mixed",
-      "why": "Anchors reported a 1.3% rebound driven by mega-cap tech and semiconductor demand, but Representative Mike Quigley and Nicholas Burns warned that mounting legislative scrutiny over chip leaks to China presents regulatory downside."
+      "why": "AI demand and cloud growth support valuations, but regulatory scrutiny, export controls on chips, and rising financing costs create significant volatility."
     },
     "S&P 500": {
       "bias": "bullish",
-      "why": "Anchors highlighted a rebound supported by tech performance and lower fuel input costs, with Neil Bradley emphasizing macro growth as the primary equity driver despite JD Vance's warnings on corporate margin pressures."
+      "why": "Evercore ISI analysts point to an average forecast of 8,600 for next year, supported by expectations of faster macroeconomic growth."
     },
     "Gold": {
       "bias": "neutral",
-      "why": "Gold was not discussed in the provided notes."
+      "why": "Gold is currently viewed as a contrarian trade in fund manager surveys, with central bank activity showing mixed signals like Australia's recent sales."
     },
     "Oil": {
       "bias": "bearish",
-      "why": "Prices dropped over 6% to August lows—with Brent falling below $85/bbl and WTI to $77/bbl—as anchors cited global demand concerns and supply returning near pre-crisis levels."
+      "why": "Prices recently dropped to August lows due to global demand concerns and risk aversion, though potential supply shifts in Venezuela remain a factor."
     }
   },
   "priced_in": [
-    "A 75% market-implied probability of a January Fed rate hike, up from 70% following Governor Waller's remarks",
-    "Consensus anticipation of at least one additional Fed rate hike in Q1, with markets digesting up to three hikes across 2027",
-    "Resolution of the US government shutdown via a stopgap funding extension through March 19",
-    "Lower operational fuel costs for travel sectors and a projected 5% near-term decline in electricity prices",
-    "Limited trade deliverables from the Miami G20 summit alongside elevated regulatory scrutiny on AI exports"
+    "Soft-landing scenario for the US economy",
+    "75% probability of a January Fed rate hike",
+    "Long US dollar position as the most crowded trade",
+    "Lower fuel costs for transportation and travel sectors",
+    "Rising regulatory scrutiny on AI chip exports"
   ],
   "debates": [
-    "Fed rate path: Fed Governor Christopher Waller advocates for two to three rate hikes in 2027, whereas Mastercard's Michelle Meyer expects only one hike in Q1 without a sustained cycle",
-    "Corporate margins: Neil Bradley argues economic growth will sustain equity performance, while VP JD Vance urges corporate executives to share profits with domestic workers rather than prioritizing capital returns",
-    "AI hardware durability: Broadcom raised its 2027 AI semiconductor guidance to $125 billion, but legislative pushes and export controls threaten Nvidia overseas deployments and server partners like Dell"
+    "Whether cooling PPI data warrants a Fed pause or if persistent core inflation necessitates further tightening",
+    "The sustainability of AI capital expenditure versus the resulting cash flow and delivery challenges",
+    "The impact of domestic wealth-sharing demands on corporate profit margins"
   ],
   "watch_next": [
-    "Commerce Secretary Howard Lutnick's testimony before the Senate Banking Committee regarding Nvidia chip leaks",
-    "Central bank rate decisions from the ECB, BOE, and BOJ",
-    "US retail sales and PPI inflation reports",
-    "Corporate earnings reports from Nike, Micron, and Oracle",
-    "Proposed Russia-Ukraine holiday ceasefire windows (Dec 31-Jan 2 and Jan 6-Jan 8)"
+    "US Retail Sales data",
+    "US PMI data",
+    "PCE price index release",
+    "January Federal Reserve policy meeting",
+    "Commerce Secretary Howard Lutnick Senate testimony",
+    "G20 summit outcomes and US-China trade meetings"
   ],
-  "generated_at": "2026-12-13T22:53:57Z",
+  "generated_at": "2026-12-15T22:30:26Z",
   "based_on": [
+    "3z1-JTUNnO8",
     "rjWceZ_Wnbs",
-    "kZuYeAxr6Z4",
-    "yI6NRbrG-KY",
-    "lgAbTpDiulw"
+    "kZuYeAxr6Z4"
   ],
-  "model": "gemini-3.8-flash"
+  "model": "gemini-3.1-flash-lite"
 }
