@@ -1,5 +1,127 @@
 [
   {
+    "id": "1cZD9PQh38c",
+    "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-15T19:45:39Z",
+    "live": "none",
+    "minutes": 87.2,
+    "thumbnail": "https://i.ytimg.com/vi/1cZD9PQh38c/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=1cZD9PQh38c",
+    "notes": {
+      "headline": "Oracle's cloud surge collides with AI infrastructure cost worries and Fed rate-path uncertainty",
+      "summary": "Oracle's doubling of cloud revenue and Cloudflare's $8.6 billion AI infrastructure deal underscored robust AI demand, but market gains were tempered by concerns over data center build-out costs and Nvidia-led tech jitters. Mixed inflation data, highlighted by rising core services PPI, reinforces expectations that the Federal Reserve will hold policy rates steady into early next year. Investors are balancing AI-driven secular growth against an anticipated earnings slowdown and shifting labor dynamics.",
+      "key_takeaways": [
+        "Oracle's cloud revenue doubled on AI computing demand, but shares pared gains on concerns over long-term data center capital costs.",
+        "Cloudflare secured a 7-year, $8.6 billion AI infrastructure deal with an unnamed US AI lab.",
+        "November PPI showed headline wholesale prices slipping 0.1% while core PPI rose 0.4%, pointing to stubborn services inflation.",
+        "Markets are pricing in fewer than three Fed rate cuts, with policymakers anticipated to stay on hold until at least January.",
+        "S&P 500 earnings growth expectations for next year are significantly lower, signaling a priced-in corporate growth slowdown.",
+        "Private credit shows rising dispersion in returns, though underlying business fundamentals and credit quality remain stable.",
+        "Corporate AI adoption is driving worker reskilling investments while curbing entry-level hiring."
+      ],
+      "macro": [
+        "Fed expected to remain on hold until at least January amid persistent services inflation.",
+        "November headline PPI fell 0.1% due to lower energy, but core PPI rose 0.4% as retailers lifted prices.",
+        "Higher-for-longer interest rates continue to pressure traditional commercial real estate valuations.",
+        "US-China trade relations and semiconductor export controls remain a key geopolitical overhang."
+      ],
+      "priced_in": [
+        "Fewer than three Fed rate cuts priced into markets (Laidler).",
+        "A significant deceleration in S&P 500 earnings growth for next year is already anticipated.",
+        "Much of the near-term AI infrastructure spending is already discounted in equity valuations."
+      ],
+      "fundamentals": [
+        "Oracle: Cloud revenue doubled due to AI demand, but stock was volatile on delivery and capex concerns.",
+        "Cloudflare: Signed a 7-year, $8.6 billion CPU and cloud infrastructure deal with a US AI lab.",
+        "AstraZeneca: Agreed to acquire Rhythm Pharmaceuticals for roughly $11 billion to enter the obesity drug market.",
+        "Commercial Real Estate: Logistics and data centers are thriving while office spaces face prolonged weakness.",
+        "Pfizer: Lowered annual profit guidance, causing shares to fall 4.35%."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "mixed",
+          "view": "Trading near multi-week lows as earnings growth expectations moderate and AI-related valuation caution persists.",
+          "source": "Dani Burger and Ben Laidler"
+        },
+        {
+          "asset": "Nasdaq",
+          "bias": "mixed",
+          "view": "Struggles to sustain gains amid tech volatility and high infrastructure cost hurdles.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Rates",
+          "bias": "neutral",
+          "view": "Yields held higher as sticky services inflation keeps the Fed on hold until at least January.",
+          "source": "Michael McKee, Bloomberg"
+        },
+        {
+          "asset": "Oil",
+          "bias": "bearish",
+          "view": "Brent crude softened, helping ease headline inflation pressures while raising margin questions.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Michael McKee",
+          "role": "International Economics and Policy Correspondent, Bloomberg",
+          "key_view": "The Fed's job is not complete as sticky services inflation keeps rate cuts on hold until at least January."
+        },
+        {
+          "name": "Anurag Rana",
+          "role": "Senior Analyst, Bloomberg Intelligence",
+          "key_view": "Oracle's cloud growth is robust, but long-term data center build-out costs create margin overhangs."
+        },
+        {
+          "name": "Ben Laidler",
+          "role": "Head of Equity Strategy, Bradesco Securities",
+          "key_view": "Markets have priced in fewer than three rate cuts and halved S&P 500 earnings growth expectations."
+        },
+        {
+          "name": "Alex Blostein",
+          "role": "Senior Analyst, Goldman Sachs Global Investment Research",
+          "key_view": "Underlying business trends and private credit allocations remain healthy despite macro uncertainty."
+        },
+        {
+          "name": "Marija Veitmane",
+          "role": "Head of Equity Research, State Street Global Markets",
+          "key_view": "Skeptical of broader market rotation rallies due to weak underlying earnings in non-tech sectors."
+        },
+        {
+          "name": "Julie Solomon",
+          "role": "Head of Real Estate, Ares",
+          "key_view": "Commercial real estate is constructive overall, fueled by secular demand for logistics and data centers."
+        },
+        {
+          "name": "Martin Whittaker",
+          "role": "CEO, Just Capital",
+          "key_view": "Companies are channeling capital into AI reskilling, while entry-level job opportunities suffer."
+        },
+        {
+          "name": "Dana Auslander",
+          "role": "CEO & Founder, Luxus",
+          "key_view": "Luxury asset demand remains resilient despite broader market drawdowns, bolstered by secondary markets."
+        }
+      ],
+      "catalysts": [
+        "December 21st: Upcoming Fed meeting",
+        "Upcoming PCE, CPI, and PPI inflation releases",
+        "January 10: Deadline for US-China trade negotiations",
+        "Howard Lutnick congressional testimony",
+        "Micron Technology earnings release"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 87,
+      "partial": false
+    },
+    "model": "gemini-3.8-flash",
+    "manual": true,
+    "processed_at": "2026-12-15T22:32:52Z"
+  },
+  {
     "id": "3z1-JTUNnO8",
     "title": "Bloomberg Surveillance 12/15/2026",
     "channel": "Bloomberg Television",

@@ -1,49 +1,57 @@
 {
-  "narrative": "Markets are currently balancing resilient US economic growth and AI-driven corporate momentum against a hawkish Federal Reserve signaling further rate hikes. While the S&P 500 is supported by long-term growth forecasts, the tech sector faces significant headwinds from national security scrutiny, export controls, and the high capital intensity of AI infrastructure. Inflation remains a focal point, with mixed PPI data keeping the prospect of a January rate hike firmly on the table. Meanwhile, energy prices have softened, providing a tailwind for consumer-facing sectors even as geopolitical tensions persist. Overall, investors are navigating a complex environment of shifting trade policies and tightening monetary conditions.",
+  "narrative": "Markets are grappling with conflicting macroeconomic signals as sticky core wholesale inflation contrasts with softer headline PPI and declining energy costs. Heavy AI infrastructure spending and cloud demand continue to fuel corporate debt issuance and tech capital intensity, but sentiment is tempered by high delivery costs, cash flow concerns, and escalating US regulatory scrutiny over semiconductor exports to China. Federal Reserve policy expectations remain unsettled, divided between calls for an extended pause and hawkish rhetoric pointing toward additional rate hikes in early 2027. Meanwhile, geopolitical friction across trade negotiations and elevated yields maintain pressure on risk assets despite resilient US economic growth.",
   "regime": "mixed",
   "assets": {
     "Nasdaq": {
       "bias": "mixed",
-      "why": "AI demand and cloud growth support valuations, but regulatory scrutiny, export controls on chips, and rising financing costs create significant volatility."
+      "view": "AI computing demand and strong cloud revenue support the index, but heavy infrastructure capital costs, financing hurdles, and mounting legislative scrutiny over semiconductor leaks to China create persistent volatility."
     },
     "S&P 500": {
-      "bias": "bullish",
-      "why": "Evercore ISI analysts point to an average forecast of 8,600 for next year, supported by expectations of faster macroeconomic growth."
+      "bias": "mixed",
+      "view": "Forecasters like Julian Emanuel see roughly 20% upside to 8,600 next year, but Dani Burger and Ben Laidler note that trading sits near multi-week lows as earnings growth expectations decelerate."
     },
     "Gold": {
       "bias": "neutral",
-      "why": "Gold is currently viewed as a contrarian trade in fund manager surveys, with central bank activity showing mixed signals like Australia's recent sales."
+      "view": "Highlighted by Vonnie Quinn as a crowded contrarian long trade in surveys, though central bank activity is shifting as Australia sells bullion for the first time in 30 years."
     },
     "Oil": {
       "bias": "bearish",
-      "why": "Prices recently dropped to August lows due to global demand concerns and risk aversion, though potential supply shifts in Venezuela remain a factor."
+      "view": "Prices slid 6% toward August lows—with WTI at $77/bbl and Brent below $85/bbl—weighed down by demand concerns, softer trading results at BP, and rising refinery capacity."
     }
   },
   "priced_in": [
-    "Soft-landing scenario for the US economy",
-    "75% probability of a January Fed rate hike",
-    "Long US dollar position as the most crowded trade",
-    "Lower fuel costs for transportation and travel sectors",
-    "Rising regulatory scrutiny on AI chip exports"
+    "Fewer than three Fed rate cuts priced into markets (Ben Laidler)",
+    "Significant deceleration in S&P 500 earnings growth for next year",
+    "Near-term AI infrastructure spending largely discounted in equity valuations",
+    "Consensus soft-landing scenario for the US economy",
+    "Long US dollar as the most crowded trade and long gold as a contrarian trade in BofA surveys",
+    "A 75% market-implied probability of a January Fed rate hike following Governor Waller's comments",
+    "At least one additional Fed rate hike in Q1 baked into consensus",
+    "Lower fuel costs benefiting travel and transportation sectors",
+    "Limited concrete deliverables from the Miami G20 summit alongside scrutiny on AI chip exports"
   ],
   "debates": [
-    "Whether cooling PPI data warrants a Fed pause or if persistent core inflation necessitates further tightening",
-    "The sustainability of AI capital expenditure versus the resulting cash flow and delivery challenges",
-    "The impact of domestic wealth-sharing demands on corporate profit margins"
+    "Fed rate trajectory: Christopher Waller advocates for two to three rate hikes in 2027, Michelle Meyer sees a single Q1 hike before pausing, while others anticipate rates holding steady until January",
+    "S&P 500 outlook: Julian Emanuel and Jonathan Ferro forecast 8,600 next year, whereas Ben Laidler and Dani Burger emphasize slowing earnings growth and caution at multi-week lows",
+    "Economic growth vs. margin squeeze: Neil Bradley views growth as key for equities, while JD Vance warns demands for domestic worker prioritization could constrain corporate profit margins"
   ],
   "watch_next": [
-    "US Retail Sales data",
-    "US PMI data",
-    "PCE price index release",
-    "January Federal Reserve policy meeting",
-    "Commerce Secretary Howard Lutnick Senate testimony",
-    "G20 summit outcomes and US-China trade meetings"
+    "December 21st Federal Reserve meeting",
+    "Upcoming PCE price index, CPI, and PPI inflation releases",
+    "Commerce Secretary Howard Lutnick's Senate Banking Committee testimony",
+    "US Retail Sales and PMI data releases",
+    "Micron Technology earnings release",
+    "New Congress session starting January 3",
+    "January 10 deadline for US-China trade negotiations",
+    "Upcoming January Federal Reserve policy meeting",
+    "US government funding expiration on March 19"
   ],
-  "generated_at": "2026-12-15T22:30:26Z",
+  "generated_at": "2026-12-15T22:33:03Z",
   "based_on": [
+    "1cZD9PQh38c",
     "3z1-JTUNnO8",
     "rjWceZ_Wnbs",
     "kZuYeAxr6Z4"
   ],
-  "model": "gemini-3.1-flash-lite"
+  "model": "gemini-3.8-flash"
 }
