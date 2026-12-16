@@ -1,5 +1,114 @@
 [
   {
+    "id": "SerGhxiYcvQ",
+    "title": "Bloomberg Surveillance 12/16/2026",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-16T16:20:34Z",
+    "live": "none",
+    "minutes": 144.3,
+    "thumbnail": "https://i.ytimg.com/vi/SerGhxiYcvQ/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=SerGhxiYcvQ",
+    "notes": {
+      "headline": "Markets weigh resilient consumer data against Fed hawkishness and Nvidia leadership uncertainty",
+      "summary": "Markets are navigating a complex environment defined by resilient US consumer spending, persistent inflation, and significant volatility in the tech sector. Investors are balancing strong retail sales data against the Federal Reserve's commitment to further policy tightening to reach a 2% inflation target. Meanwhile, Nvidia faces intense scrutiny over CEO Jensen Huang's personal affairs and regulatory investigations, creating 'key-man risk' that weighs on broader tech sentiment. The banking sector remains under pressure from a flattening yield curve, while AI-related debt issuance continues to surge, raising questions about credit market sustainability.",
+      "key_takeaways": [
+        "Nvidia faces significant 'key-man risk' due to scrutiny of CEO Jensen Huang's personal affairs and regulatory investigations.",
+        "US retail sales data showed resilience, with the control group rising 0.7% in November, beating expectations.",
+        "Fed President John Williams signaled that further policy tightening is likely necessary to return inflation to 2%.",
+        "AI-related debt issuance has surpassed $200 billion this year, with expectations for continued growth in 2027.",
+        "The S&P 500 Bank Index has struggled significantly, reflecting concerns over the flattening yield curve and restrictive rate environment.",
+        "Investors are shifting focus from pure growth to profitability, execution, and entry points in a higher-cost capital environment."
+      ],
+      "macro": [
+        "Fed officials emphasize that inflation remains persistent, necessitating a restrictive policy stance.",
+        "The US yield curve remains flattened, signaling recession concerns and pressuring bank profitability.",
+        "Geopolitical tensions, particularly US-China chip export restrictions, remain a significant market headwind.",
+        "Financial conditions are tightening, which may challenge future corporate capital expenditure.",
+        "The labor market remains a key focus for policymakers adjusting unemployment projections."
+      ],
+      "priced_in": [
+        "Market participants expect a higher-for-longer interest rate environment.",
+        "Expectations for a hawkish Fed pivot in 2027 are being factored into current pricing.",
+        "Earnings growth is expected to decelerate from 28-30% this year to approximately 15% next year.",
+        "The market is pricing in continued volatility in the tech sector due to regulatory and leadership concerns.",
+        "Credit markets are not yet pricing in a significant widening of spreads despite heavy AI-related debt supply."
+      ],
+      "fundamentals": [
+        "Nvidia's valuation is under pressure from leadership uncertainty and potential regulatory overreach.",
+        "Banking sector fundamentals are deteriorating, with regional banks showing particular weakness.",
+        "Consumer spending remains the primary driver of economic growth, though future sustainability is questioned.",
+        "AI-related companies are heavily reliant on external financing, increasing sensitivity to credit conditions.",
+        "Commodity prices, including copper and crude oil, have hit year-to-date lows reflecting global growth concerns."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "mixed",
+          "view": "The index faces volatility as investors weigh resilient economic data against recession fears and tech sector risks.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Nasdaq",
+          "bias": "mixed",
+          "view": "Tech stocks are pressured by company-specific leadership risks and broader concerns regarding AI sustainability.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Rates",
+          "bias": "bullish",
+          "view": "Yields remain elevated as the Federal Reserve maintains a restrictive policy stance to combat inflation.",
+          "source": "John Williams, NY Fed President"
+        },
+        {
+          "asset": "Gold",
+          "bias": "bullish",
+          "view": "Gold is viewed as an attractive diversifier in the current uncertain market environment.",
+          "source": "Steven Major, Tradition Dubai"
+        }
+      ],
+      "guests": [
+        {
+          "name": "John Williams",
+          "role": "President, New York Fed",
+          "key_view": "Further policy tightening is likely necessary to return inflation to the 2% target on a sustained basis."
+        },
+        {
+          "name": "Lisa Shalett",
+          "role": "CIO, Morgan Stanley Wealth Management",
+          "key_view": "Maintains a constructive view on equities for 2027, expecting earnings growth to support the market."
+        },
+        {
+          "name": "Amanda Lynam",
+          "role": "Chief Credit Strategist, Goldman Sachs",
+          "key_view": "The credit market is in a precarious position due to AI-related debt, but spreads are not yet widening significantly."
+        },
+        {
+          "name": "Aditya Bhave",
+          "role": "Head of US Economics, BofA Global Research",
+          "key_view": "The consumer remains resilient, requiring the Fed to maintain higher rates to slow the economy."
+        },
+        {
+          "name": "Sen. Thom Tillis",
+          "role": "Republican Senator from North Carolina",
+          "key_view": "The divide between Congress and the White House on AI policy and China relations is creating regulatory uncertainty."
+        }
+      ],
+      "catalysts": [
+        "US Retail Sales and PPI data",
+        "ECB and BOE rate decisions",
+        "Micron earnings",
+        "Congressional hearings on AI policy",
+        "Ongoing developments in the Nvidia leadership investigation"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 144,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-16T21:32:17Z"
+  },
+  {
     "id": "z-JWvvIAstU",
     "title": "Trump Takes Questions From Press at G20",
     "channel": "Bloomberg Television",

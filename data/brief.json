@@ -1,48 +1,49 @@
 {
-  "narrative": "Markets are grappling with intense AI infrastructure capital expenditure scrutiny and a deep tech selloff, headlined by Nvidia falling 50% from record highs. Macro sentiment is divided, with JPMorgan and Jefferies trimming long-term S&P 500 targets while Evercore ISI maintains an upbeat 8,600 forecast for next year. Persistent inflation signals, including November core PPI rising 0.4% m/m (4.9% YoY), have kept expectations for an imminent Federal Reserve rate pivot on hold until at least January. Geopolitical focus is squarely on the G20 summit, where President Trump and Chinese President Xi are addressing AI governance and the approaching January trade truce deadline. Meanwhile, crude oil has weakened to four-month lows, providing some headline inflation relief while the US dollar continues to attract persistent capital flows.",
+  "narrative": "Markets are navigating persistent core inflation and hawkish Federal Reserve messaging, as Fed President John Williams signaled additional tightening may be required to reach 2% inflation. Technology and mega-cap equities face severe turbulence driven by Nvidia's leadership uncertainty, regulatory probes, and heavy debt issuance surpassing $200 billion for AI infrastructure. Wall Street sentiment is increasingly cautious, with Bank of America showing equity exposure at post-GFC lows and firms like JPMorgan and Jefferies slashing 2027 S&P 500 targets. While US retail sales data beat expectations with a 0.7% rise in the control group, yield curve flattening and deteriorating banking fundamentals continue to signal recession risks. Concurrently, WTI and Brent crude oil have dropped to multi-month and year-to-date lows, easing headline price pressures while reinforcing global growth concerns.",
   "regime": "mixed",
   "assets": {
     "Nasdaq": {
-      "bias": "bearish",
-      "view": "Romaine Bostick reports tech stocks are under heavy pressure as investors rotate out of high-valuation AI leaders, while anchors highlight financing costs, delivery concerns, and export controls despite robust cloud revenue."
+      "bias": "mixed",
+      "why": "Tech stocks face pressure from Nvidia's leadership investigation and high capital costs for AI infrastructure, despite selective cloud momentum highlighted by Oracle and Cloudflare."
     },
     "S&P 500": {
       "bias": "mixed",
-      "view": "Anchors note the index is in correction territory following target cuts by JPMorgan and Jefferies, though Julian Emanuel at Evercore ISI maintains a bullish target of 8,600 citing multiple compression."
+      "why": "The index trades with elevated volatility as resilient consumer spending clashes with Wall Street price target cuts, an inverted yield curve, and banking sector weakness."
     },
     "Gold": {
-      "bias": "neutral",
-      "view": "Vonnie Quinn reports gold is viewed primarily as a contrarian trade in surveys, noting central bank activity such as Australia selling gold reserves for the first time in 30 years."
+      "bias": "mixed",
+      "why": "Steven Major views gold as an attractive diversifier in an uncertain macro climate, though Vonnie Quinn notes it is treated as a contrarian trade while central banks like Australia trim holdings."
     },
     "Oil": {
       "bias": "bearish",
-      "view": "Tim Stenovec and Lisa Abramowicz note WTI and Brent crude dropped roughly 2% to four-month lows, easing broad inflation concerns while BP flags weaker trading results."
+      "why": "WTI and Brent crude slipped to four-month and year-to-date lows amid broad concerns over global economic growth and weakening refining and trading margins."
     }
   },
   "priced_in": [
-    "Fewer than three Fed rate cuts, with policymakers anticipated to remain on hold until at least January",
-    "A significant deceleration in S&P 500 earnings growth expectations for next year",
-    "Equity exposure and allocations near multi-year lows according to Bank of America fund manager surveys",
-    "Near-term AI infrastructure spending already discounted into valuations",
-    "A soft-landing consensus scenario alongside a wait-and-see stance on the US-China trade truce"
+    "A higher-for-longer interest rate path with policymakers remaining on hold until at least January and fewer than three cuts expected",
+    "Deceleration of corporate earnings growth from 28-30% down to approximately 15% next year",
+    "Conservative institutional equity positioning, with fund manager equity allocations near post-global financial crisis lows",
+    "Market absorption of near-term AI infrastructure capex and associated debt issuance",
+    "Pending outcome of the US-China trade truce set to expire in January"
   ],
   "debates": [
-    "S&P 500 trajectory: Wall Street target cuts and correction concerns versus Evercore ISI's Julian Emanuel forecasting an advance to 8,600",
-    "Economic landing: Consensus pricing of a soft landing versus BofA's Michael Hartnett warning that hard landing risks are underpriced",
-    "Fed rate path: Expectations for a policy pause versus Nuveen's Tony Rodriguez warning of policy error from hikes and persistent core inflation forcing restrictive rates",
-    "AI sustainability: Strong cloud demand reported by Oracle and Cloudflare versus heavy capex, debt burdens, and Nvidia leadership uncertainty"
+    "Hard landing versus soft landing: Consensus prices a soft landing, but Michael Hartnett warns hard landing risks are underpriced",
+    "S&P 500 trajectory: Julian Emanuel targets 8,600 next year on multiple compression dynamics, whereas JPMorgan and Jefferies slashed long-term targets as all 11 sectors ended red",
+    "Fed policy path: John Williams argues further tightening is likely needed, while Tony Rodriguez cautions that additional hikes risk a severe policy error",
+    "Nvidia stability: Trump asserted he stabilized markets by reinstating Jensen Huang, but investors still price a 50% probability Huang will depart by late 2027"
   ],
   "watch_next": [
-    "December 21st Federal Reserve meeting and upcoming January policy meeting",
-    "January 10 expiration deadline for the US-China trade truce",
-    "Upcoming US PCE, CPI, and PPI inflation releases",
-    "US Retail Sales and PMI data releases",
+    "December 21, 2026: FOMC meeting",
+    "January 10: Expiration of the US-China trade truce",
+    "Upcoming January Federal Reserve policy meeting",
+    "US inflation and growth releases: PCE price index, CPI, PPI, and PMI data",
+    "ECB and Bank of England interest rate decisions",
     "Micron Technology earnings release",
-    "Trump and Xi G20 bilateral meeting and outcomes",
-    "Howard Lutnick / Commerce Department Secretary Senate testimony"
+    "Congressional hearings on AI policy and Howard Lutnick testimony"
   ],
-  "generated_at": "2026-12-16T01:06:29Z",
+  "generated_at": "2026-12-16T21:32:40Z",
   "based_on": [
+    "SerGhxiYcvQ",
     "z-JWvvIAstU",
     "6zmrFeAzEB8",
     "1cZD9PQh38c",
