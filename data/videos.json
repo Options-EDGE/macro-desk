@@ -1,5 +1,80 @@
 [
   {
+    "id": "z-JWvvIAstU",
+    "title": "Trump Takes Questions From Press at G20",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-15T23:52:46Z",
+    "live": "none",
+    "minutes": 9.3,
+    "thumbnail": "https://i.ytimg.com/vi/z-JWvvIAstU/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=z-JWvvIAstU",
+    "notes": {
+      "headline": "Trump and Xi to discuss AI and trade truce at G20",
+      "summary": "President Trump and Chinese President Xi Jinping are set to meet at the G20 summit to discuss AI guardrails and trade issues. The market is closely watching for a potential extension of the trade truce, which expires in January. Trump also addressed the Russia-Ukraine war and the status of Nvidia, emphasizing that the US is leading in AI.",
+      "key_takeaways": [
+        "Trump and Xi to hold a bilateral meeting to discuss AI and trade.",
+        "Trade truce between the US and China is set to expire in January.",
+        "Trump emphasized US leadership in AI and the potential for mutual or no guardrails.",
+        "Trump commented on the Russia-Ukraine war, suggesting Zelenskyy should hold elections.",
+        "Trump claimed he prevented a market collapse by reinstating Jensen Huang."
+      ],
+      "macro": [
+        "Geopolitics: US-China trade tensions and the Russia-Ukraine war are central themes.",
+        "Global Economy: Artificial intelligence and national security are key discussion points for the G20 leaders."
+      ],
+      "priced_in": [
+        "Market is awaiting news on the extension of the US-China trade truce.",
+        "Expectations for potential AI regulation discussions between the US and China."
+      ],
+      "fundamentals": [
+        "Nvidia: Trump claimed his intervention prevented a market collapse by reinstating Jensen Huang.",
+        "Trade: US-China trade truce expires in January; extension is critical for global markets."
+      ],
+      "assets": [
+        {
+          "asset": "Nasdaq",
+          "bias": "neutral",
+          "view": "Market focus is on the outcome of the US-China trade truce and AI policy discussions.",
+          "source": "Josh Lipsky, Atlantic Council"
+        },
+        {
+          "asset": "S&P 500",
+          "bias": "neutral",
+          "view": "Global economic sentiment depends on the outcome of the G20 meetings and trade negotiations.",
+          "source": "Josh Lipsky, Atlantic Council"
+        },
+        {
+          "asset": "Other: Oil",
+          "bias": "neutral",
+          "view": "No specific impact mentioned, but geopolitical tensions remain a factor.",
+          "source": "Josh Lipsky, Atlantic Council"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Josh Lipsky",
+          "role": "Senior Director, GeoEconomics Center at the Atlantic Council",
+          "key_view": "The G20 meeting is a critical opportunity for the US and China to address global economic and security issues, specifically AI and the trade truce."
+        },
+        {
+          "name": "Kurt Volker",
+          "role": "Former US Special Representative for Ukraine Negotiations",
+          "key_view": "Trump's rhetoric on Ukraine shows a disconnect from the reality of the war, as he blames Ukraine for the conflict rather than Russia."
+        }
+      ],
+      "catalysts": [
+        "January 10: Expiration of the US-China trade truce",
+        "Upcoming G20 bilateral meeting between Trump and Xi"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 9,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-16T01:05:25Z"
+  },
+  {
     "id": "6zmrFeAzEB8",
     "title": "Wall Street Cuts 2027 Forecasts as Market Selloff Deepens",
     "channel": "Bloomberg Television",

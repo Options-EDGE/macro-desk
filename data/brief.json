@@ -1,48 +1,52 @@
 {
-  "narrative": "Markets are currently navigating a complex environment defined by persistent core inflation and the heavy capital intensity of the AI infrastructure buildout. While cloud demand remains a bright spot, investors are increasingly wary of valuation compression and the potential for a policy error as the Fed maintains a restrictive stance. Equity sentiment is cooling, with fund manager exposure at multi-year lows and analysts revising long-term targets downward. Geopolitical friction, particularly regarding US-China trade and semiconductor export controls, continues to weigh on global sentiment. Meanwhile, the US dollar remains a preferred destination for capital, supported by resilient growth and higher-for-longer rate expectations.",
+  "narrative": "Markets are grappling with intense AI infrastructure capital expenditure scrutiny and a deep tech selloff, headlined by Nvidia falling 50% from record highs. Macro sentiment is divided, with JPMorgan and Jefferies trimming long-term S&P 500 targets while Evercore ISI maintains an upbeat 8,600 forecast for next year. Persistent inflation signals, including November core PPI rising 0.4% m/m (4.9% YoY), have kept expectations for an imminent Federal Reserve rate pivot on hold until at least January. Geopolitical focus is squarely on the G20 summit, where President Trump and Chinese President Xi are addressing AI governance and the approaching January trade truce deadline. Meanwhile, crude oil has weakened to four-month lows, providing some headline inflation relief while the US dollar continues to attract persistent capital flows.",
   "regime": "mixed",
   "assets": {
     "Nasdaq": {
-      "bias": "mixed",
-      "why": "AI-driven cloud demand supports valuations, but tech faces significant volatility from high infrastructure costs, regulatory headwinds, and rotation out of high-valuation names."
+      "bias": "bearish",
+      "view": "Romaine Bostick reports tech stocks are under heavy pressure as investors rotate out of high-valuation AI leaders, while anchors highlight financing costs, delivery concerns, and export controls despite robust cloud revenue."
     },
     "S&P 500": {
       "bias": "mixed",
-      "why": "The index is balancing bearish sentiment from analysts cutting 2027 targets against bullish long-term forecasts that see potential upside from multiple compression."
+      "view": "Anchors note the index is in correction territory following target cuts by JPMorgan and Jefferies, though Julian Emanuel at Evercore ISI maintains a bullish target of 8,600 citing multiple compression."
     },
     "Gold": {
       "bias": "neutral",
-      "why": "Gold is currently viewed as a contrarian trade in fund manager surveys, with central bank activity showing mixed signals like Australia's recent selling."
+      "view": "Vonnie Quinn reports gold is viewed primarily as a contrarian trade in surveys, noting central bank activity such as Australia selling gold reserves for the first time in 30 years."
     },
     "Oil": {
       "bias": "bearish",
-      "why": "Prices have hit four-month lows, with the decline viewed as a potential tailwind for inflation, though it also raises concerns about corporate margins."
+      "view": "Tim Stenovec and Lisa Abramowicz note WTI and Brent crude dropped roughly 2% to four-month lows, easing broad inflation concerns while BP flags weaker trading results."
     }
   },
   "priced_in": [
-    "Fewer than three Fed rate cuts",
-    "Fed on hold until at least January",
-    "Deceleration in 2027 S&P 500 earnings growth",
-    "Soft-landing scenario",
-    "Long US dollar as a crowded trade"
+    "Fewer than three Fed rate cuts, with policymakers anticipated to remain on hold until at least January",
+    "A significant deceleration in S&P 500 earnings growth expectations for next year",
+    "Equity exposure and allocations near multi-year lows according to Bank of America fund manager surveys",
+    "Near-term AI infrastructure spending already discounted into valuations",
+    "A soft-landing consensus scenario alongside a wait-and-see stance on the US-China trade truce"
   ],
   "debates": [
-    "Whether cooling data warrants a Fed pause or if persistent core inflation necessitates further tightening",
-    "The sustainability of AI infrastructure spending versus the heavy capital intensity and debt issuance required to fund it",
-    "The risk of an economic hard landing being underpriced by the market"
+    "S&P 500 trajectory: Wall Street target cuts and correction concerns versus Evercore ISI's Julian Emanuel forecasting an advance to 8,600",
+    "Economic landing: Consensus pricing of a soft landing versus BofA's Michael Hartnett warning that hard landing risks are underpriced",
+    "Fed rate path: Expectations for a policy pause versus Nuveen's Tony Rodriguez warning of policy error from hikes and persistent core inflation forcing restrictive rates",
+    "AI sustainability: Strong cloud demand reported by Oracle and Cloudflare versus heavy capex, debt burdens, and Nvidia leadership uncertainty"
   ],
   "watch_next": [
-    "December 21st: Fed meeting",
-    "January 10th: Deadline for US-China trade negotiations",
-    "Upcoming PCE, CPI, and PPI inflation releases",
-    "Micron Technology earnings",
-    "US Retail Sales and PMI data"
+    "December 21st Federal Reserve meeting and upcoming January policy meeting",
+    "January 10 expiration deadline for the US-China trade truce",
+    "Upcoming US PCE, CPI, and PPI inflation releases",
+    "US Retail Sales and PMI data releases",
+    "Micron Technology earnings release",
+    "Trump and Xi G20 bilateral meeting and outcomes",
+    "Howard Lutnick / Commerce Department Secretary Senate testimony"
   ],
-  "generated_at": "2026-12-16T01:00:31Z",
+  "generated_at": "2026-12-16T01:06:29Z",
   "based_on": [
+    "z-JWvvIAstU",
     "6zmrFeAzEB8",
     "1cZD9PQh38c",
     "3z1-JTUNnO8"
   ],
-  "model": "gemini-3.1-flash-lite"
+  "model": "gemini-3.8-flash"
 }
