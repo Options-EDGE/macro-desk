@@ -1,5 +1,118 @@
 [
   {
+    "id": "6zmrFeAzEB8",
+    "title": "Wall Street Cuts 2027 Forecasts as Market Selloff Deepens",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-15T23:01:35Z",
+    "live": "none",
+    "minutes": 98.8,
+    "thumbnail": "https://i.ytimg.com/vi/6zmrFeAzEB8/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=6zmrFeAzEB8",
+    "notes": {
+      "headline": "Wall Street cuts 2027 S&P 500 targets as market selloff deepens amid AI concerns",
+      "summary": "Financial conditions are tightening and equity markets are facing a broad-based selloff as investors reassess AI-driven growth and the risk of a Fed policy error. Analysts are lowering 2027 S&P 500 targets, citing cooling sentiment and the absence of a market 'clearing event'. While some tech names like Oracle show resilience, broader concerns over geopolitical tensions and persistent inflation are driving a rotation into defensive sectors.",
+      "key_takeaways": [
+        "JPMorgan and Jefferies cut 2027 S&P 500 targets; all 11 S&P sectors ended in the red.",
+        "Nvidia shares dropped 50% from record highs, erasing $2.9 trillion in value.",
+        "Bank of America's fund manager survey shows equity exposure at the lowest levels since the global financial crisis.",
+        "Michael Hartnett (BofA) warns that the risk of an economic hard landing is underpriced.",
+        "Investors are pricing in a 50% probability that Jensen Huang may no longer be Nvidia's CEO by late 2027.",
+        "The G20 summit highlighted a lack of global consensus on AI oversight and economic coordination."
+      ],
+      "macro": [
+        "Core PPI remains elevated at 4.9% YoY, complicating the Fed's path.",
+        "Geopolitical tensions and US-China trade relations, including potential export controls, remain key risks.",
+        "The US labor market shows signs of stagnation with decelerating wage gains.",
+        "Global supply chains are fracturing, reducing the role of finance in binding nations together."
+      ],
+      "priced_in": [
+        "Market is pricing in a cautious outlook with equity allocations at multi-year lows.",
+        "Investors are waiting for a definitive Fed pivot to rate cuts before increasing risk.",
+        "Expectations for 2027 earnings growth are being adjusted downward.",
+        "Market is increasingly focused on the potential for a US-China economic breakdown in late 2027."
+      ],
+      "fundamentals": [
+        "Oracle shares rose 9.9% on strong AI-driven cloud sales.",
+        "Nvidia shares are down 50% from record highs with high volatility.",
+        "Absci Corp shares plunged over 30% following disappointing drug trial results.",
+        "BP is implementing a $6 billion cost-reduction plan.",
+        "Corporate bond spreads are widening, particularly in high-yield segments."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "bearish",
+          "view": "The index is in correction territory as sentiment cools and analysts lower long-term targets.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Nasdaq 100",
+          "bias": "bearish",
+          "view": "Tech stocks are under significant pressure as investors rotate out of high-valuation AI names.",
+          "source": "Romaine Bostick, Bloomberg"
+        },
+        {
+          "asset": "Rates",
+          "bias": "bearish",
+          "view": "Further Fed hikes could lead to a policy error and a hard economic landing.",
+          "source": "Tony Rodriguez, Nuveen"
+        },
+        {
+          "asset": "Oil",
+          "bias": "bearish",
+          "view": "WTI and Brent crude are down about 2%, hitting a four-month low.",
+          "source": "Tim Stenovec"
+        },
+        {
+          "asset": "USD",
+          "bias": "bullish",
+          "view": "The US dollar remains the preeminent destination for global capital flows.",
+          "source": "Brendan McKenna, Societe Generale"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Jon Hirtle",
+          "role": "Founder & Executive Chairman, Hirtle & Co",
+          "key_view": "Investors should be cautious about AI-related tilts and focus on portfolio construction to manage volatility."
+        },
+        {
+          "name": "Tony Rodriguez",
+          "role": "Head of Fixed Income Strategy, Nuveen",
+          "key_view": "Three Fed hikes next year would significantly increase the risk of a classic policy error."
+        },
+        {
+          "name": "Diane Swonk",
+          "role": "Chief Economist, KPMG",
+          "key_view": "The US economy is resilient but faces underlying fragility as consumers manage cash flow through debt."
+        },
+        {
+          "name": "David Schwimmer",
+          "role": "CEO, LSEG",
+          "key_view": "LSEG focuses on data licensing rather than feeding proprietary data into AI models to maintain integrity."
+        },
+        {
+          "name": "Amy Wu Silverman",
+          "role": "Head of Derivatives Strategy, RBC Capital Markets",
+          "key_view": "Investors should be cautious as the market has not yet reached a 'clearing event'."
+        }
+      ],
+      "catalysts": [
+        "G20 summit developments",
+        "Upcoming FOMC meetings",
+        "US producer inflation data",
+        "Retail sales and import price data",
+        "Micron earnings"
+      ],
+      "sentiment": "risk-off",
+      "covered_minutes": 99,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-16T01:00:25Z"
+  },
+  {
     "id": "1cZD9PQh38c",
     "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
     "channel": "Bloomberg Television",
