@@ -1,5 +1,132 @@
 [
   {
+    "id": "g1sGfyFmWuE",
+    "title": "Wall Street Rally Broadens as Consumer & Energy Stocks Lead",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-18T23:01:55Z",
+    "live": "none",
+    "minutes": 92.4,
+    "thumbnail": "https://i.ytimg.com/vi/g1sGfyFmWuE/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=g1sGfyFmWuE",
+    "notes": {
+      "headline": "Wall Street rally broadens beyond tech into consumer, energy, and cyclicals",
+      "summary": "U.S. equities extended gains for a third consecutive session as the market rally broadened past mega-cap tech into consumer discretionary, energy, financials, and industrials. Supported by U.S. consumer sentiment rising to a 10-month high and solid retail spending indicators, investors looked past hawkish Federal Reserve rhetoric and mixed semiconductor earnings. Markets are focusing on mid-teens corporate earnings growth forecasts alongside selective re-evaluations across tech and AI valuations.",
+      "key_takeaways": [
+        "Market breadth is improving beyond AI and chips into consumer discretionary, energy, industrials, and financials.",
+        "US consumer sentiment reached a 10-month high, aiding holiday retail optimism and experiential discretionary spending.",
+        "Cybersecurity stocks are surging into a potential 'golden age' on corporate demand and recent data breaches.",
+        "Micron declined following weak guidance, and Nike and Lennar dropped after disappointing results.",
+        "Carnival posted record revenues and booking volumes, while Darden Restaurants raised its full-year outlook.",
+        "U.S. gas prices dropped for 13 consecutive weeks to their lowest levels since March.",
+        "Congressional scrutiny is focusing on Nvidia's board and executive governance regarding export control enforcement."
+      ],
+      "macro": [
+        "U.S. consumer sentiment rose to a 10-month high, though personal finance concerns linger.",
+        "Markets are pricing a soft-landing narrative while shrugging off hawkish Fed rhetoric, but policy-mistake risk remains debated.",
+        "Gas prices declined for 13 consecutive weeks, reaching the lowest levels since March and providing consumer relief.",
+        "Congressional scrutiny over China policy, tech export control enforcement, and corporate governance is intensifying."
+      ],
+      "priced_in": [
+        "S&P 500 consensus earnings growth expectations of around 14% to mid-teens for the coming year.",
+        "A more selective approach to AI valuations rather than broad tech multiple expansion.",
+        "Market expectations of two additional Fed rate hikes, diverging from more hawkish dot-plot projections.",
+        "Expectations for record-breaking domestic box office weekend performance reaching up to $500 million."
+      ],
+      "fundamentals": [
+        "Micron Technology posted an underwhelming earnings report and weak outlook on soft PC and consumer device demand.",
+        "Darden Restaurants raised its full-year guidance on strong sales growth and an Uber Eats partnership.",
+        "Carnival Corp. delivered record annual revenues and booking volumes.",
+        "Nike dropped following a sales miss and supply chain headwinds; Lennar slipped on weak quarterly results.",
+        "Cybersecurity providers (Palo Alto Networks, CrowdStrike, Fortinet) saw robust corporate spending priorities.",
+        "Michaels reported a 20% increase in seasonal craft sales driven by younger demographic demand."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "bullish",
+          "view": "The index is extending a broad-based relief rally across multiple sectors beyond tech.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Nasdaq 100",
+          "bias": "bullish",
+          "view": "The index is posting gains despite chipmaker weakness and heightened scrutiny of tech valuations.",
+          "source": "Seana Smith, Global X"
+        },
+        {
+          "asset": "Rates",
+          "bias": "mixed",
+          "view": "Treasury yields are mixed across maturities due to ongoing uncertainty over the Fed policy trajectory.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Stephen Parker",
+          "role": "Co-Head of Global Investment Strategy, JPMorgan Private Bank",
+          "key_view": "Markets have repriced to offer attractive 12-month opportunities even if AI capital expenditure decelerates."
+        },
+        {
+          "name": "Mimi Duff",
+          "role": "Senior Client Advisor, Head of NY Office, Gentrust",
+          "key_view": "Year-end flows may be driving the bounce, but investors should target cybersecurity and equal-weight S&P exposure."
+        },
+        {
+          "name": "Simeon Siegel",
+          "role": "Senior Retail & Ecommerce Analyst, Guggenheim Securities",
+          "key_view": "Nike must repair its brand and profit margins first, with earnings bottoming before revenue growth resumes."
+        },
+        {
+          "name": "Régis Schultz",
+          "role": "CEO, JD Sports",
+          "key_view": "Retail is shifting toward fewer, larger, and higher-performing physical stores as digital commerce expands."
+        },
+        {
+          "name": "Seana Smith",
+          "role": "Senior Investment Strategist, Global X",
+          "key_view": "The breadth of buying across cyclicals is encouraging even amid lingering macro headwinds."
+        },
+        {
+          "name": "Kim Forrest",
+          "role": "Founder and Chief Investment Officer, Bokeh Capital Partners",
+          "key_view": "The market is undergoing a healthy valuation re-evaluation in AI, refocusing on durable long-term value."
+        },
+        {
+          "name": "Emily Kilcrease",
+          "role": "Senior Fellow and Director, Center for a New American Security",
+          "key_view": "Congressional oversight of tech boards regarding export control compliance is likely to persist."
+        },
+        {
+          "name": "David Boone",
+          "role": "CEO, Michaels",
+          "key_view": "Younger consumers are rotating away from screen time toward analog, creative crafts, supporting discretionary retail."
+        },
+        {
+          "name": "Paul Dergarabedian",
+          "role": "Marketplace Trends Head, Rentrak",
+          "key_view": "Record box office demand points to exceptionally strong consumer interest in experiential entertainment."
+        },
+        {
+          "name": "Nathan Louer",
+          "role": "CEO, Magnolia Bakery",
+          "key_view": "Brand scaling is relying on a quality-controlled franchise model with strict operational standards."
+        }
+      ],
+      "catalysts": [
+        "Final weekend domestic box office receipts",
+        "Holiday shopping spending and retail sales figures",
+        "Upcoming U.S. economic data releases and upcoming Fed policy decisions",
+        "Congressional hearings on export controls and tech governance"
+      ],
+      "sentiment": "risk-on",
+      "covered_minutes": 92,
+      "partial": false
+    },
+    "model": "gemini-3.8-flash",
+    "manual": true,
+    "processed_at": "2026-12-19T13:21:48Z"
+  },
+  {
     "id": "uQ7dKIzwx2E",
     "title": "Bloomberg Surveillance 12/18/2026",
     "channel": "Bloomberg Television",

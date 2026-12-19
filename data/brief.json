@@ -1,14 +1,14 @@
 {
-  "narrative": "Markets are pausing as cautious guidance from Micron and internal administration rifts over chip export controls temper AI-driven optimism. Macro headwinds persist as the market prepares for potential back-to-back Federal Reserve rate hikes in January and March 2027, holding the 10-year Treasury yield near 4.98%. In addition to rising capital costs and rate pressure, data center projects are facing regulatory and power hurdles. Despite near-term volatility, market strategists expect mid-teens earnings growth to underpin long-term equity performance. Meanwhile, moderating energy prices are anticipated to assist disinflation math into the first quarter.",
+  "narrative": "The market is currently navigating a transition from narrow AI-driven leadership to a broader rally encompassing consumer, energy, and industrial sectors. While US consumer sentiment has reached a 10-month high, investors are balancing this optimism against hawkish Fed expectations for back-to-back rate hikes in early 2027. Semiconductor stocks face specific headwinds from Micron's weak guidance and intensifying congressional scrutiny over export controls. Meanwhile, energy price moderation is providing a disinflationary tailwind, though elevated Treasury yields continue to pressure equity valuations. Overall, the narrative remains a tug-of-war between a soft-landing thesis and the risks of a 'higher for longer' policy environment.",
   "regime": "mixed",
   "assets": {
     "Nasdaq": {
       "bias": "mixed",
-      "why": "Stephen Parker of JPMorgan Private Bank notes near-term pressure from AI capex scrutiny and higher yields, though productivity potential provides long-term support."
+      "why": "The index faces near-term pressure from AI capex scrutiny and higher yields, though it remains supported by long-term productivity potential."
     },
     "S&P 500": {
       "bias": "mixed",
-      "why": "Stephen Parker of JPMorgan Private Bank highlights that current repricing offers an attractive entry point for long-term investors given expected mid-teens earnings growth."
+      "why": "While the index is seeing a broad-based relief rally, analysts view current repricing as an entry point for long-term investors supported by mid-teens earnings growth."
     },
     "Gold": {
       "bias": "neutral",
@@ -16,18 +16,19 @@
     },
     "Oil": {
       "bias": "neutral",
-      "why": "Rob Kaplan of Goldman Sachs views moderating energy prices as an ongoing development helping to alleviate imported inflation pressures."
+      "why": "Energy prices are moderating, which is viewed as helpful for alleviating inflation pressures rather than a directional trade."
     }
   },
   "priced_in": [
     "Two additional Fed rate hikes in early 2027",
-    "A 'higher for longer' interest rate environment",
-    "Aggressive AI capex expectations repriced lower across semiconductor supply chains",
-    "Increased caution regarding the sustainability of high profit margins in tech"
+    "S&P 500 consensus earnings growth of 14% to mid-teens",
+    "Aggressive AI capex expectations being repriced lower",
+    "Higher for longer interest rate environment"
   ],
   "debates": [
-    "Near-term AI infrastructure friction and capex ROI scrutiny versus long-term productivity and mid-teens earnings growth",
-    "Internal administration divisions over US-China chip export policy causing policy uncertainty"
+    "Market soft-landing narrative versus the risk of a policy mistake",
+    "Sustainability of high tech profit margins amid rising capital costs for AI infrastructure",
+    "Divergence between market expectations of rate hikes and the Fed's more hawkish dot-plot projections"
   ],
   "watch_next": [
     "University of Michigan Consumer Sentiment (Dec 21)",
@@ -35,9 +36,10 @@
     "Jobless claims (Dec 24)",
     "January hyperscaler earnings and 2027 capex guidance"
   ],
-  "generated_at": "2026-12-19T12:17:08Z",
+  "generated_at": "2026-12-19T13:22:18Z",
   "based_on": [
+    "g1sGfyFmWuE",
     "uQ7dKIzwx2E"
   ],
-  "model": "gemini-3.8-flash"
+  "model": "gemini-3.1-flash-lite"
 }
