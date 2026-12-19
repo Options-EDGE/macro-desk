@@ -1,34 +1,34 @@
 {
-  "narrative": "The market is currently navigating a transition from narrow AI-driven leadership to a broader rally encompassing consumer, energy, and industrial sectors. While US consumer sentiment has reached a 10-month high, investors are balancing this optimism against hawkish Fed expectations for back-to-back rate hikes in early 2027. Semiconductor stocks face specific headwinds from Micron's weak guidance and intensifying congressional scrutiny over export controls. Meanwhile, energy price moderation is providing a disinflationary tailwind, though elevated Treasury yields continue to pressure equity valuations. Overall, the narrative remains a tug-of-war between a soft-landing thesis and the risks of a 'higher for longer' policy environment.",
+  "narrative": "Markets are navigating a year-end transition characterized by a broadening rally beyond tech, even as concerns over AI infrastructure spending and regulatory scrutiny intensify. While the U.S. economy shows resilience, the Federal Reserve's path remains a focal point with expectations of back-to-back rate hikes in early 2027. Elevated 10-year Treasury yields near 5% continue to act as a headwind for equity multiples, pressuring high-growth sectors. Investors are increasingly shifting their focus from broad AI optimism to fundamental earnings power and corporate margin sustainability. Overall, the market is balancing a soft-landing narrative against the risks of persistent inflation and policy-mistake potential.",
   "regime": "mixed",
   "assets": {
     "Nasdaq": {
       "bias": "mixed",
-      "why": "The index faces near-term pressure from AI capex scrutiny and higher yields, though it remains supported by long-term productivity potential."
+      "why": "The index shows strong momentum and reached a one-month high, but faces near-term pressure from chipmaker weakness, AI capex scrutiny, and higher interest rates."
     },
     "S&P 500": {
-      "bias": "mixed",
-      "why": "While the index is seeing a broad-based relief rally, analysts view current repricing as an entry point for long-term investors supported by mid-teens earnings growth."
+      "bias": "bullish",
+      "why": "The index is benefiting from a broadening relief rally across consumer, energy, and cyclical sectors, with strategists viewing mid-teens earnings growth as long-term support."
     },
     "Gold": {
-      "bias": "neutral",
-      "why": "Gold was not covered in the provided notes."
+      "bias": "bullish",
+      "why": "Lisa Shalett of Morgan Stanley Wealth Management favors gold as a key component of alternative investments within a diversified portfolio."
     },
     "Oil": {
       "bias": "neutral",
-      "why": "Energy prices are moderating, which is viewed as helpful for alleviating inflation pressures rather than a directional trade."
+      "why": "Brent crude trades near $90 with persistent geopolitical tensions, though moderating energy prices are helping to alleviate inflation pressures."
     }
   },
   "priced_in": [
     "Two additional Fed rate hikes in early 2027",
-    "S&P 500 consensus earnings growth of 14% to mid-teens",
-    "Aggressive AI capex expectations being repriced lower",
-    "Higher for longer interest rate environment"
+    "Resilient economic growth despite higher-for-longer interest rates",
+    "Consensus earnings growth expectations of 14% to mid-teens for 2027",
+    "A more selective approach to AI valuations"
   ],
   "debates": [
-    "Market soft-landing narrative versus the risk of a policy mistake",
-    "Sustainability of high tech profit margins amid rising capital costs for AI infrastructure",
-    "Divergence between market expectations of rate hikes and the Fed's more hawkish dot-plot projections"
+    "Whether the Fed will deliver back-to-back hikes in January and March versus a more dovish path",
+    "The sustainability of high profit margins in tech given the rising capital costs for AI infrastructure",
+    "The impact of potential AI regulation and chip export controls on tech governance"
   ],
   "watch_next": [
     "University of Michigan Consumer Sentiment (Dec 21)",
@@ -36,8 +36,9 @@
     "Jobless claims (Dec 24)",
     "January hyperscaler earnings and 2027 capex guidance"
   ],
-  "generated_at": "2026-12-19T13:22:18Z",
+  "generated_at": "2026-12-19T13:45:37Z",
   "based_on": [
+    "FfsjCVPPrxc",
     "g1sGfyFmWuE",
     "uQ7dKIzwx2E"
   ],

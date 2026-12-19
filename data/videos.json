@@ -127,6 +127,105 @@
     "processed_at": "2026-12-19T13:21:48Z"
   },
   {
+    "id": "FfsjCVPPrxc",
+    "title": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxing’",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-18T22:35:39Z",
+    "live": "none",
+    "minutes": 44.5,
+    "thumbnail": "https://i.ytimg.com/vi/FfsjCVPPrxc/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=FfsjCVPPrxc",
+    "notes": {
+      "headline": "Nasdaq 100 hits one-month high as investors navigate year-end volatility and earnings concentration",
+      "summary": "U.S. equity markets are closing the week with gains, led by the Nasdaq 100, as investors balance resilient economic growth against high interest rates and earnings uncertainty. Analysts emphasize the need for disciplined long-term investing, noting that while big tech continues to drive performance, concentration risks and overly optimistic earnings forecasts warrant caution. The shift toward AI-driven retail trading and a focus on fundamental earnings power remain central themes as the market looks toward 2027.",
+      "key_takeaways": [
+        "Nasdaq 100 reached a one-month high, with the S&P 500 on track for its first weekly gain of December.",
+        "Earnings forecasts for 2027 are considered too high, necessitating a focus on fundamental earnings power.",
+        "Active management is challenged by market concentration, with equal-weighted indices suggested as a mitigation strategy.",
+        "Retail investors are increasingly utilizing AI agents and options markets to navigate dynamic pricing.",
+        "Investors are advised to remain disciplined and avoid being shaken out by short-term volatility.",
+        "Big tech companies are facing scrutiny over heavy AI infrastructure spending and potential regulatory overreach."
+      ],
+      "macro": [
+        "Fed tightening cycle is expected to conclude by the second quarter of 2027.",
+        "The U.S. economy has shown resilience, avoiding recession despite high interest rates.",
+        "Persistent 10-year yields near 5% act as a headwind for market multiples.",
+        "Regulatory scrutiny of AI development is a growing risk factor.",
+        "The housing market remains effectively frozen for those without low-rate mortgages."
+      ],
+      "priced_in": [
+        "Resilient economic growth despite higher-for-longer interest rate expectations.",
+        "High expectations for earnings growth, though valuations have compressed in some sectors.",
+        "Market caution regarding the impact of potential AI regulation on big tech."
+      ],
+      "fundamentals": [
+        "Tech sector concentration remains a primary risk to S&P 500 performance.",
+        "Dividends are viewed as a key signal of management confidence and earnings power.",
+        "Cybersecurity spending and AI-driven dynamic pricing are impacting corporate margins.",
+        "Heavy AI infrastructure investment may pressure dividend-paying capacity for some tech firms."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "bullish",
+          "view": "Historical data suggests flattish years in a market cycle are typically followed by strong returns.",
+          "source": "Nick Colas, DataTrek Research"
+        },
+        {
+          "asset": "Nasdaq 100",
+          "bias": "bullish",
+          "view": "The index shows strong momentum after reaching a one-month high.",
+          "source": "Anchors"
+        },
+        {
+          "asset": "Gold",
+          "bias": "bullish",
+          "view": "Gold is favored as a component of alternative investments in a diversified portfolio.",
+          "source": "Lisa Shalett, Morgan Stanley Wealth Management"
+        },
+        {
+          "asset": "Rates",
+          "bias": "bearish",
+          "view": "The 10-year yield at 5% creates a headwind for market multiples.",
+          "source": "Anchors"
+        },
+        {
+          "asset": "Oil",
+          "bias": "neutral",
+          "view": "Brent crude trades near $90 with concerns that geopolitical tensions will persist into 2027.",
+          "source": "Anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Lisa Shalett",
+          "role": "CIO, Morgan Stanley Wealth Management",
+          "key_view": "Earnings forecasts for next year are too high, and investors should favor equal-weighted indices to mitigate concentration risk."
+        },
+        {
+          "name": "Nick Colas",
+          "role": "Co-founder, DataTrek Research",
+          "key_view": "Investors should focus on long-term earnings power and avoid being shaken out by short-term volatility."
+        },
+        {
+          "name": "Max Chafkin",
+          "role": "Bloomberg",
+          "key_view": "Big tech companies are trading more like meme stocks, driven by uncertain AI narratives."
+        }
+      ],
+      "catalysts": [
+        "Fourth-quarter earnings reports",
+        "Corporate guidance updates in early 2027"
+      ],
+      "sentiment": "risk-on",
+      "covered_minutes": 44,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-19T13:45:32Z"
+  },
+  {
     "id": "uQ7dKIzwx2E",
     "title": "Bloomberg Surveillance 12/18/2026",
     "channel": "Bloomberg Television",
