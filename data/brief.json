@@ -1,53 +1,43 @@
 {
-  "narrative": "Markets are navigating persistent core inflation and hawkish Federal Reserve messaging, as Fed President John Williams signaled additional tightening may be required to reach 2% inflation. Technology and mega-cap equities face severe turbulence driven by Nvidia's leadership uncertainty, regulatory probes, and heavy debt issuance surpassing $200 billion for AI infrastructure. Wall Street sentiment is increasingly cautious, with Bank of America showing equity exposure at post-GFC lows and firms like JPMorgan and Jefferies slashing 2027 S&P 500 targets. While US retail sales data beat expectations with a 0.7% rise in the control group, yield curve flattening and deteriorating banking fundamentals continue to signal recession risks. Concurrently, WTI and Brent crude oil have dropped to multi-month and year-to-date lows, easing headline price pressures while reinforcing global growth concerns.",
+  "narrative": "Markets are pausing as cautious guidance from Micron and internal administration rifts over chip export controls temper AI-driven optimism. Macro headwinds persist as the market prepares for potential back-to-back Federal Reserve rate hikes in January and March 2027, holding the 10-year Treasury yield near 4.98%. In addition to rising capital costs and rate pressure, data center projects are facing regulatory and power hurdles. Despite near-term volatility, market strategists expect mid-teens earnings growth to underpin long-term equity performance. Meanwhile, moderating energy prices are anticipated to assist disinflation math into the first quarter.",
   "regime": "mixed",
   "assets": {
     "Nasdaq": {
       "bias": "mixed",
-      "why": "Tech stocks face pressure from Nvidia's leadership investigation and high capital costs for AI infrastructure, despite selective cloud momentum highlighted by Oracle and Cloudflare."
+      "why": "Stephen Parker of JPMorgan Private Bank notes near-term pressure from AI capex scrutiny and higher yields, though productivity potential provides long-term support."
     },
     "S&P 500": {
       "bias": "mixed",
-      "why": "The index trades with elevated volatility as resilient consumer spending clashes with Wall Street price target cuts, an inverted yield curve, and banking sector weakness."
+      "why": "Stephen Parker of JPMorgan Private Bank highlights that current repricing offers an attractive entry point for long-term investors given expected mid-teens earnings growth."
     },
     "Gold": {
-      "bias": "mixed",
-      "why": "Steven Major views gold as an attractive diversifier in an uncertain macro climate, though Vonnie Quinn notes it is treated as a contrarian trade while central banks like Australia trim holdings."
+      "bias": "neutral",
+      "why": "Gold was not covered in the provided notes."
     },
     "Oil": {
-      "bias": "bearish",
-      "why": "WTI and Brent crude slipped to four-month and year-to-date lows amid broad concerns over global economic growth and weakening refining and trading margins."
+      "bias": "neutral",
+      "why": "Rob Kaplan of Goldman Sachs views moderating energy prices as an ongoing development helping to alleviate imported inflation pressures."
     }
   },
   "priced_in": [
-    "A higher-for-longer interest rate path with policymakers remaining on hold until at least January and fewer than three cuts expected",
-    "Deceleration of corporate earnings growth from 28-30% down to approximately 15% next year",
-    "Conservative institutional equity positioning, with fund manager equity allocations near post-global financial crisis lows",
-    "Market absorption of near-term AI infrastructure capex and associated debt issuance",
-    "Pending outcome of the US-China trade truce set to expire in January"
+    "Two additional Fed rate hikes in early 2027",
+    "A 'higher for longer' interest rate environment",
+    "Aggressive AI capex expectations repriced lower across semiconductor supply chains",
+    "Increased caution regarding the sustainability of high profit margins in tech"
   ],
   "debates": [
-    "Hard landing versus soft landing: Consensus prices a soft landing, but Michael Hartnett warns hard landing risks are underpriced",
-    "S&P 500 trajectory: Julian Emanuel targets 8,600 next year on multiple compression dynamics, whereas JPMorgan and Jefferies slashed long-term targets as all 11 sectors ended red",
-    "Fed policy path: John Williams argues further tightening is likely needed, while Tony Rodriguez cautions that additional hikes risk a severe policy error",
-    "Nvidia stability: Trump asserted he stabilized markets by reinstating Jensen Huang, but investors still price a 50% probability Huang will depart by late 2027"
+    "Near-term AI infrastructure friction and capex ROI scrutiny versus long-term productivity and mid-teens earnings growth",
+    "Internal administration divisions over US-China chip export policy causing policy uncertainty"
   ],
   "watch_next": [
-    "December 21, 2026: FOMC meeting",
-    "January 10: Expiration of the US-China trade truce",
-    "Upcoming January Federal Reserve policy meeting",
-    "US inflation and growth releases: PCE price index, CPI, PPI, and PMI data",
-    "ECB and Bank of England interest rate decisions",
-    "Micron Technology earnings release",
-    "Congressional hearings on AI policy and Howard Lutnick testimony"
+    "University of Michigan Consumer Sentiment (Dec 21)",
+    "PCE price data (Dec 23)",
+    "Jobless claims (Dec 24)",
+    "January hyperscaler earnings and 2027 capex guidance"
   ],
-  "generated_at": "2026-12-16T21:32:40Z",
+  "generated_at": "2026-12-19T12:17:08Z",
   "based_on": [
-    "SerGhxiYcvQ",
-    "z-JWvvIAstU",
-    "6zmrFeAzEB8",
-    "1cZD9PQh38c",
-    "3z1-JTUNnO8"
+    "uQ7dKIzwx2E"
   ],
   "model": "gemini-3.8-flash"
 }

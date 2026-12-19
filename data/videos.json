@@ -1,5 +1,113 @@
 [
   {
+    "id": "uQ7dKIzwx2E",
+    "title": "Bloomberg Surveillance 12/18/2026",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-18T16:38:26Z",
+    "live": "none",
+    "minutes": 144.6,
+    "thumbnail": "https://i.ytimg.com/vi/uQ7dKIzwx2E/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=uQ7dKIzwx2E",
+    "notes": {
+      "headline": "Markets pause as Micron's weak outlook and hawkish Fed expectations temper AI-driven optimism",
+      "summary": "Equity markets are experiencing a pullback as investors weigh resilient earnings against concerns over chip export restrictions, regulatory hurdles for data centers, and a hawkish Federal Reserve. While long-term AI productivity gains remain a central thesis, near-term sentiment is dampened by Micron's underwhelming guidance and the prospect of back-to-back rate hikes in early 2027. Geopolitical friction regarding US-China trade policy and internal administration rifts further complicate the outlook for the semiconductor sector.",
+      "key_takeaways": [
+        "Micron shares fell following a cautious sales outlook and concerns over export controls and consumer market weakness.",
+        "The Federal Reserve is expected to potentially deliver back-to-back rate hikes in January and March 2027.",
+        "Data center buildouts face increasing friction, with 10% to 20% of projects encountering regulatory or power constraints.",
+        "Internal administration rifts regarding chip export policy are creating significant market uncertainty.",
+        "Despite near-term volatility, strategists see mid-teens earnings growth as a long-term support for the bull market.",
+        "Energy price moderation is expected to assist with disinflation math in Q1 2027."
+      ],
+      "macro": [
+        "Fed expected to hike rates in January and March 2027 to combat persistent inflation.",
+        "US Treasury yields remain elevated, with the 10-year near 4.98%.",
+        "Geopolitical tensions between the US and China, specifically regarding chip export controls and rare earths.",
+        "Labor market resilience remains a critical factor for Fed policy decisions.",
+        "Housing market remains constrained by the 'lock-in' effect of low mortgage rates."
+      ],
+      "priced_in": [
+        "Market is pricing in two additional Fed rate hikes in early 2027.",
+        "Aggressive AI capex expectations are being repriced lower across semiconductor supply chains.",
+        "Investors are increasingly cautious about the sustainability of high profit margins in tech.",
+        "Expectations of a 'higher for longer' interest rate environment."
+      ],
+      "fundamentals": [
+        "Micron reported Q1 EPS of $39.93, but provided cautious forward guidance.",
+        "Stellantis downgraded by JP Morgan due to a challenging 2027 transition year.",
+        "Nike continues to face sales slumps in sportswear and its Jordan brand.",
+        "Winnebago Industries cut its full-year revenue forecast citing a difficult environment.",
+        "Hyperscalers face rising capital costs for AI infrastructure, shifting focus toward ROI."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "mixed",
+          "view": "Repricing offers an attractive entry point for long-term investors given mid-teens earnings growth.",
+          "source": "Stephen Parker, JPMorgan Private Bank"
+        },
+        {
+          "asset": "Nasdaq",
+          "bias": "mixed",
+          "view": "Near-term pressure from AI capex scrutiny and higher yields, but supported by long-term productivity potential.",
+          "source": "Stephen Parker, JPMorgan Private Bank"
+        },
+        {
+          "asset": "Rates",
+          "bias": "bearish",
+          "view": "Yields remain elevated as the market prepares for potential back-to-back Fed rate hikes.",
+          "source": "Krishna Guha, Evercore ISI"
+        },
+        {
+          "asset": "USD",
+          "bias": "bullish",
+          "view": "Strong dollar driven by widening interest rate differentials as the Fed outpaces other central banks.",
+          "source": "Krishna Guha, Evercore ISI"
+        },
+        {
+          "asset": "Oil",
+          "bias": "neutral",
+          "view": "Moderating energy prices are helping to alleviate imported inflation pressures.",
+          "source": "Rob Kaplan, Goldman Sachs"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Stephen Parker",
+          "role": "Co-Head of Global Investment Strategy, JPMorgan Private Bank",
+          "key_view": "Current valuations offer a compelling buying opportunity on a 12-month horizon as earnings remain resilient."
+        },
+        {
+          "name": "Krishna Guha",
+          "role": "Vice Chair & Head of Central Bank Strategy, Evercore ISI",
+          "key_view": "The BOJ faces a tough challenge supporting the yen while the Fed gears up for further rate hikes."
+        },
+        {
+          "name": "Dan Ives",
+          "role": "Partner & Senior Managing Director, Yorkville Ives & Co",
+          "key_view": "Memory sector faces execution risk as 10-20% of data centers encounter regulatory and power constraints."
+        },
+        {
+          "name": "Rob Kaplan",
+          "role": "Vice Chairman, Goldman Sachs",
+          "key_view": "The Fed should proceed gradually with rate hikes to avoid a capital market slowdown."
+        }
+      ],
+      "catalysts": [
+        "University of Michigan Consumer Sentiment (Dec 21)",
+        "PCE price data (Dec 23)",
+        "Jobless claims (Dec 24)",
+        "January hyperscaler earnings and 2027 capex guidance"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 145,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-19T12:16:16Z"
+  },
+  {
     "id": "SerGhxiYcvQ",
     "title": "Bloomberg Surveillance 12/16/2026",
     "channel": "Bloomberg Television",
