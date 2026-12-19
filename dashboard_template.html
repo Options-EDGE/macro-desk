@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Macro Desk</title>
+<title>Options Edge Macro Desk</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0b0d10; --panel:#12161b; --panel2:#171c22; --line:#232a33; --text:#e6e9ee; --muted:#8b95a3;
-  --accent:#ff9f1a; --bull:#22c55e; --bear:#ef4444; --neutral:#94a3b8; --mixed:#eab308;
+  --bg:#0E1116; --panel:#141922; --panel2:#1A202B; --line:#252D3A; --text:#E8EBF0; --muted:#8B95A3;
+  --accent:#F2B33D; --bull:#2FBF71; --bear:#E5484D; --neutral:#94a3b8; --mixed:#eab308;
   --mono:'IBM Plex Mono',ui-monospace,monospace; --sans:'Inter',system-ui,sans-serif;
 }
 :root[data-theme="light"]{
@@ -24,6 +24,12 @@ header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:s
 .brand{display:flex;align-items:baseline;gap:12px}
 .brand h1{margin:0;font:700 22px var(--sans);letter-spacing:.02em}
 .brand h1 span{color:var(--accent)}
+.brand .sub{font:600 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.mark{width:26px;height:26px;align-self:center}
+.says{display:block;font:500 11.5px var(--sans);color:var(--muted);margin:0 0 6px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:14px 18px;margin:28px 0 0}
+.cta p{margin:0;font-size:14px}
+.disclaimer{margin-top:14px;line-height:1.6}
 .stamp{font:12px var(--mono);color:var(--muted)}
 .actions{display:flex;gap:8px;flex-wrap:wrap}
 .btn{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:7px 12px;border-radius:8px;font:500 13px var(--sans);cursor:pointer}
@@ -67,6 +73,7 @@ summary:before{content:"▸ ";} details[open] summary:before{content:"▾ ";}
 .tag{font:600 10px var(--mono);padding:2px 6px;border-radius:4px;background:var(--panel2);color:var(--muted)}
 footer{margin-top:30px;color:var(--muted);font:12px var(--mono)}
 @media (max-width:900px){
+  .brand{flex-wrap:wrap;row-gap:2px} .brand h1{font-size:19px;white-space:nowrap}
   .brief,.lists{grid-template-columns:1fr} .assets{grid-template-columns:repeat(2,1fr)}
   .card-top{grid-template-columns:1fr} .detail-grid{grid-template-columns:1fr}
 }
@@ -75,9 +82,11 @@ footer{margin-top:30px;color:var(--muted);font:12px var(--mono)}
 <body>
 <div class="wrap">
   <header>
-    <div class="brand"><h1>MACRO<span>DESK</span></h1><span class="stamp" id="stamp"></span></div>
+    <div class="brand"><svg class="mark" viewBox="0 0 26 26" aria-hidden="true"><line x1="2" y1="6" x2="24" y2="6" stroke="#2FBF71" stroke-width="2" stroke-dasharray="3 2"/><line x1="2" y1="20" x2="24" y2="20" stroke="#E5484D" stroke-width="2" stroke-dasharray="3 2"/><polyline points="2,17 8,12 13,15 18,9 24,8" fill="none" stroke="#F2B33D" stroke-width="2.2"/></svg><h1>OPTIONS<span> EDGE</span></h1><span class="sub">Macro Desk</span><span class="stamp" id="stamp"></span></div>
     <div class="actions">
-      <a class="btn primary" id="updateBtn" target="_blank" rel="noopener">⟳ Update now</a>
+      <a class="btn primary" id="playbookBtn" target="_blank" rel="noopener">The Trifecta Playbook</a>
+      <a class="btn" id="telegramBtn" target="_blank" rel="noopener">Join on Telegram</a>
+      <a class="btn" id="updateBtn" target="_blank" rel="noopener">⟳ Update now</a>
       <a class="btn" id="linkBtn" target="_blank" rel="noopener">+ Add video links</a>
       <button class="btn" id="themeBtn">◐ Theme</button>
     </div>
@@ -89,6 +98,7 @@ footer{margin-top:30px;color:var(--muted);font:12px var(--mono)}
     <div class="brief">
       <div class="panel">
         <p class="label">Desk brief <span id="regime"></span></p>
+        <span class="says">What Bloomberg guests are saying, summarized by AI.</span>
         <p class="narrative" id="narrative"></p>
       </div>
       <div class="panel">
@@ -111,10 +121,21 @@ footer{margin-top:30px;color:var(--muted);font:12px var(--mono)}
   </div>
   <div class="feed" id="feed"></div>
 
-  <footer>Summaries generated automatically by AI from Bloomberg Television videos. Always check the source before trading.</footer>
+  <div class="cta" id="cta">
+    <p><b>Turn the macro picture into a plan.</b> Read the options levels and trade NQ &amp; ES with a plan.</p>
+    <div class="actions"><a class="btn primary" id="ctaPlaybook" target="_blank" rel="noopener">Get The Trifecta Playbook</a><a class="btn" id="ctaTelegram" target="_blank" rel="noopener">Join on Telegram</a></div>
+  </div>
+
+  <footer>
+    <div class="disclaimer">AI-generated summaries of public Bloomberg Television videos. May contain errors. Educational only. Not financial advice. Always check the source.</div>
+    <div class="disclaimer">Options Edge is not affiliated with or endorsed by Bloomberg. Trading futures and options involves substantial risk of loss.</div>
+    <div class="disclaimer">© Options Edge · options-edge.com</div>
+  </footer>
 </div>
 
 <script>
+// Options Edge links: fill TELEGRAM with your public invite link (leave "" to hide the buttons)
+const LINKS = { playbook: "https://options-edge.com", telegram: "" };
 const DATA = /*__DATA__*/null;
 const D = DATA || {videos:[],brief:null};
 const $ = id => document.getElementById(id);
@@ -132,6 +153,10 @@ $("themeBtn").onclick = () => {
 };
 
 // header
+[["playbookBtn","playbook"],["ctaPlaybook","playbook"],["telegramBtn","telegram"],["ctaTelegram","telegram"]].forEach(([id,k]) => {
+  if (LINKS[k]) $(id).href = LINKS[k]; else $(id).style.display = "none";
+});
+if (!LINKS.playbook && !LINKS.telegram) $("cta").style.display = "none";
 $("stamp").textContent = D.generated_at ? "Updated " + fmt(D.generated_at) : "";
 if (D.update_url) $("updateBtn").href = D.update_url; else $("updateBtn").style.display = "none";
 if (D.links_url) $("linkBtn").href = D.links_url; else $("linkBtn").style.display = "none";
@@ -143,14 +168,14 @@ if (D.last_errors && D.last_errors.length) {
 const B = D.brief;
 if (B) {
   $("narrative").textContent = B.narrative || "";
-  $("regime").innerHTML = B.regime ? ` · <span class="chip ${cls(B.regime)}">${esc(B.regime)}</span>` : "";
+  $("regime").innerHTML = B.regime ? ` · overall tone <span class="chip ${cls(B.regime)}">${esc(B.regime)}</span>` : "";
   $("pricedIn").innerHTML = list(B.priced_in);
   $("debates").innerHTML = list(B.debates);
   $("watchNext").innerHTML = list(B.watch_next);
   const order = ["Nasdaq","S&P 500","Gold","Oil"];
   $("assets").innerHTML = order.map(k => {
     const a = (B.assets||{})[k] || {bias:"neutral", why:"Not covered."};
-    return `<div class="asset ${cls(a.bias)}"><h3>${esc(k)} <span class="chip ${cls(a.bias)}">${esc(a.bias)}</span></h3><p>${esc(a.why)}</p></div>`;
+    return `<div class="asset ${cls(a.bias)}"><h3>${esc(k)}</h3><span class="says">What Bloomberg guests are saying: <span class="chip ${cls(a.bias)}">${esc(a.bias)}</span></span><p>${esc(a.why)}</p></div>`;
   }).join("");
   const used = Object.values(D.usage||{}).slice(-1)[0];
   $("coverage").innerHTML = `<li>Brief built from ${ (B.based_on||[]).length } show(s)</li><li>Brief generated ${esc(fmt(B.generated_at))}</li>` +
@@ -199,7 +224,7 @@ function card(v) {
         <h2><a href="${esc(v.url)}" target="_blank" rel="noopener" style="color:inherit">${esc(v.title)}</a></h2>
         <p class="headline">${esc(n.headline)}</p>
         <p class="summary">${esc(n.summary)}</p>
-        <div class="views">${views}</div>
+        ${views ? `<span class="says" style="margin-top:8px">What guests are saying:</span>` : ""}<div class="views" style="margin-top:0">${views}</div>
       </div>
     </div>
     <details>
@@ -209,7 +234,7 @@ function card(v) {
         <div><h4>What the market is pricing</h4><ul>${list(n.priced_in)}</ul></div>
         <div><h4>Macro</h4><ul>${list(n.macro)}</ul></div>
         <div><h4>Fundamentals</h4><ul>${list(n.fundamentals)}</ul></div>
-        <div><h4>Asset views</h4><ul>${list(assetViews)}</ul></div>
+        <div><h4>Guest views by asset</h4><ul>${list(assetViews)}</ul></div>
         <div><h4>Guests</h4><ul>${list(guests)}</ul></div>
         <div><h4>Catalysts</h4><ul>${list(n.catalysts)}</ul></div>
       </div>
