@@ -1,47 +1,50 @@
 {
-  "narrative": "Markets are contending with rising bond yields and an assertive Federal Reserve, with investors pricing in two additional rate hikes in early 2027 as the 10-year Treasury yield nears 5.1%. Equities face a crosscurrent of resilient economic momentum against elevated 2027 earnings hurdles and rising credit spreads. Tech sentiment is pressured by heavy AI cash burn and debt issuance, even as cybersecurity spending surges following recent breaches. Meanwhile, geopolitics remains a focal point due to US-Cuba diplomatic tensions and shipping risks in the Strait of Hormuz. Energy markets are caught between these geopolitical supply vulnerabilities and downward pressure from expanding inventory stockpiles.",
+  "narrative": "Markets are grappling with a hawkish Federal Reserve as minutes revealed some officials contemplated a 50-basis-point hike in December, with markets now pricing in two additional increases in early 2027. Rising bond yields, with the 10-year Treasury yield approaching 5.1%, are applying pressure to equity valuations even as corporate earnings expectations for 2027 remain elevated at 17%. The tech sector is navigating divergent drivers, facing scrutiny over heavy AI infrastructure cash burn alongside defensive momentum in cybersecurity spending. Crude oil remains volatile, caught between mounting inventory builds and geopolitical threats spanning the Strait of Hormuz and US-Cuba relations. Rapid monetary tightening has concurrently raised estimated US recession odds to 25% over the coming year.",
   "regime": "mixed",
   "assets": {
     "Nasdaq": {
       "bias": "mixed",
-      "why": "Drew Pettit of Roundhill Investments views tech as bearish due to credit market conditions and AI capex concerns, while Sarah Kunst of Cleo Capital sees a mixed outlook citing valuation risks and regulatory headwinds balanced against robust cybersecurity spending."
+      "why": "Drew Pettit (Roundhill Investments) highlights downside from credit tightening and heavy AI capex, while Sarah Kunst (Cleo Capital) sees valuation and regulatory risks counterbalanced by strong cybersecurity demand."
     },
     "S&P 500": {
-      "bias": "bullish",
-      "why": "Kevin Mahn of Hennion & Walsh and JoAnne Bianco of BondBloxx hold a bullish outlook driven by economic resilience and projected high single-digit 2027 gains, though show anchors note pressure from 5.1% yields and lofty 17% earnings expectations."
+      "bias": "mixed",
+      "why": "Kevin Mahn (Hennion & Walsh) and JoAnne Bianco (BondBloxx) expect high single-digit gains in 2027 on US economic resilience, but anchors note headwinds from yields nearing 5.1% and high earnings hurdle rates."
     },
     "Gold": {
       "bias": "neutral",
-      "why": "Gold was not covered in the broadcasts."
+      "why": "Gold was not covered in the provided notes."
     },
     "Oil": {
-      "bias": "bearish",
-      "why": "Show anchors note prices are declining under pressure from growing stockpiles, though Amrita Sen of Energy Aspects characterizes oil as fragile and sensitive to geopolitical disruptions in the Strait of Hormuz and Cuba."
+      "bias": "mixed",
+      "why": "Amrita Sen (Energy Aspects) views prices as fragile and sensitive to geopolitical shocks, whereas anchors observe downward pressure from growing stockpiles despite Middle East and Cuba supply concerns."
     }
   },
   "priced_in": [
-    "Two 25-basis-point Fed rate hikes in Q1 2027 / by March 2027 (90% probability next month)",
-    "A higher-for-longer interest rate environment with the 10-year Treasury approaching 5.1%",
-    "Deceleration in earnings growth for 2027 compared to 2026 alongside a high 17% corporate earnings baseline",
+    "Two Fed rate hikes in early 2027 / by March 2027, with a 90% probability of a 25bps hike next month",
+    "A 'higher for longer' interest rate environment",
+    "Consensus that the labor market is not currently a source of inflation risk",
     "Geopolitical risk premium in energy markets",
-    "Flight-to-quality sentiment and continued volatility linked to AI development and cybersecurity threats"
+    "Flight-to-quality sentiment amid year-end liquidity concerns and credit spread widening",
+    "Deceleration in earnings growth for 2027 compared to 2026"
   ],
   "debates": [
-    "Equity resilience vs. rate drag: Kevin Mahn and JoAnne Bianco expect high single-digit equity gains on economic strength, whereas anchors warn that near-5.1% yields and ambitious 17% earnings growth targets leave stocks vulnerable.",
-    "Oil supply threats vs. inventory builds: Amrita Sen emphasizes price sensitivity to geopolitical shocks in Cuba and the Strait of Hormuz, while anchors point to downward pressure from rising stockpiles.",
-    "AI fundamentals: Robust long-term infrastructure and cybersecurity demand contrasted against high corporate cash burn rates and increased tech debt issuance."
+    "Whether 2027 corporate earnings growth can achieve the projected 17% or disappoint against decelerating economic conditions",
+    "Whether oil prices will succumb to expanding stockpiles or surge due to geopolitical supply disruptions in the Strait of Hormuz and Cuba (anchors vs Amrita Sen)",
+    "Whether rapid Fed tightening will prompt a US recession (estimated at 25% odds) or permit high single-digit equity gains supported by economic resilience (Kevin Mahn, JoAnne Bianco)",
+    "Tech durability: AI infrastructure valuation risk and cash burn (Drew Pettit) versus non-discretionary corporate cybersecurity spending (Sarah Kunst)"
   ],
   "watch_next": [
     "December FOMC minutes release",
     "Upcoming US payroll and jobless claims data",
+    "PCE inflation numbers reflecting AI investment impact",
     "January 27th Senate Foreign Affairs Committee hearing",
     "February 9th Congressional hearing on AI safety",
     "March 19th budget deadline",
-    "2027 corporate earnings reports",
-    "US airline flight schedule updates regarding Cuba"
+    "US airline flight schedule updates regarding Cuba and 2027 corporate earnings reports"
   ],
-  "generated_at": "2026-12-30T23:35:37Z",
+  "generated_at": "2026-12-30T23:49:39Z",
   "based_on": [
+    "54-zt86vOoA",
     "JU2a9g8xR-4",
     "yv0R3Drkubk"
   ],

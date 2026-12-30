@@ -1,5 +1,61 @@
 [
   {
+    "id": "54-zt86vOoA",
+    "title": "Minutes Show All Fed Officials Supported December Rate Hike",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-30T19:32:49Z",
+    "live": "none",
+    "minutes": 2.7,
+    "thumbnail": "https://i.ytimg.com/vi/54-zt86vOoA/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=54-zt86vOoA",
+    "notes": {
+      "headline": "Fed minutes reveal some officials considered 50bps rate hike in December",
+      "summary": "Bloomberg's Matthew Boesler highlights that Fed minutes show some participants considered a 50 basis point hike in December and that further increases may be appropriate if inflation does not show convincing progress. Additionally, some officials noted that lowering inflation might require softening in the labor market, despite widespread agreement that the labor market is not currently a source of inflation risk. The discussion also touched on the potential for AI investment to impact inflation trajectories.",
+      "key_takeaways": [
+        "Some Fed officials considered a 50 basis point hike in December.",
+        "Fed officials see further rate increases as appropriate if inflation progress remains insufficient.",
+        "Some Fed officials suggest that lowering inflation may require softening in the labor market.",
+        "There is widespread agreement that the labor market is currently not a source of inflation risk.",
+        "AI investment is becoming a source of inflation that can be seen in PCE numbers."
+      ],
+      "macro": [
+        "Fed / rates: Some officials considered 50bps hike in December; further increases likely appropriate.",
+        "Inflation: Progress has stalled; some officials see need for labor market softening.",
+        "Labor: Market is stable and near maximum employment, but wage growth is decelerating."
+      ],
+      "priced_in": [
+        "Market consensus is that the labor market is not a source of inflation risk."
+      ],
+      "fundamentals": [
+        "AI investment is becoming a source of inflation that can be seen in PCE numbers."
+      ],
+      "assets": [
+        {
+          "asset": "Rates",
+          "bias": "bearish",
+          "view": "Fed officials signal that further rate increases may be appropriate.",
+          "source": "Matthew Boesler, Bloomberg News"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Matthew Boesler",
+          "role": "Reporter, Bloomberg News",
+          "key_view": "Fed officials are considering further rate hikes and potential labor market softening to combat persistent inflation."
+        }
+      ],
+      "catalysts": [
+        "PCE numbers"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 3,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-30T23:47:00Z"
+  },
+  {
     "id": "JU2a9g8xR-4",
     "title": "Bloomberg Surveillance 12/30/2026",
     "channel": "Bloomberg Television",
