@@ -1,5 +1,109 @@
 [
   {
+    "id": "d8EfEBJF9d8",
+    "title": "US Probes Source of Purported Cuban Weapons",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-30T20:35:51Z",
+    "live": "none",
+    "minutes": 95.6,
+    "thumbnail": "https://i.ytimg.com/vi/d8EfEBJF9d8/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=d8EfEBJF9d8",
+    "notes": {
+      "headline": "Markets slide on Cuba geopolitical tensions and AI security concerns ahead of Fed minutes",
+      "summary": "Markets are experiencing a risk-off session driven by geopolitical tensions surrounding US actions in Cuba and a cyberattack on Google's AI labs. Investors are balancing these headline risks with thin year-end liquidity and anticipation of the upcoming Fed minutes. The semiconductor sector is underperforming as market participants reassess AI-related valuations and potential regulatory hurdles.",
+      "key_takeaways": [
+        "Geopolitical uncertainty regarding US-Cuba relations is weighing on investor sentiment.",
+        "A cyberattack on Google's AI labs has heightened concerns over AI security and potential misuse.",
+        "Market participants are closely awaiting Fed minutes for clarity on interest rate policy and inflation.",
+        "Thin year-end liquidity is amplifying market volatility across major indices.",
+        "Semiconductor stocks, including Nvidia, are underperforming amid broader tech sector scrutiny.",
+        "Lawmakers and strategists are questioning the strategic clarity and justification for US military actions in Cuba."
+      ],
+      "macro": [
+        "Geopolitical tensions involving the US, Cuba, and Iran are creating market uncertainty.",
+        "Investors are monitoring the Fed's stance on inflation and future interest rate paths.",
+        "Fiscal concerns are rising regarding the lack of strategic objectives in recent military actions.",
+        "The 10-year Treasury yield is hovering around 5.06%."
+      ],
+      "priced_in": [
+        "Market is pricing in a cautious outlook due to geopolitical risks and thin year-end liquidity.",
+        "Investors are discounting the potential for immediate, unchecked AI-driven growth.",
+        "Market participants expect continued volatility until the release of Fed minutes."
+      ],
+      "fundamentals": [
+        "Semiconductor sector is showing specific weakness, with Nvidia shares lower.",
+        "Google's AI lab cyberattack has raised significant concerns regarding cybersecurity and AI model safety.",
+        "Brent crude oil prices have shown mixed reactions, reflecting both geopolitical supply concerns and demand shifts.",
+        "Investors are increasingly focused on the sustainability of AI-related capital expenditures and monetization."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "bearish",
+          "view": "The index is experiencing broad-based weakness and downward pressure.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Nasdaq",
+          "bias": "bearish",
+          "view": "The index is underperforming due to weakness in the semiconductor sector and AI-related valuations.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Oil",
+          "bias": "mixed",
+          "view": "Brent crude prices are volatile, reacting to geopolitical tensions and energy demand concerns.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Rates",
+          "bias": "neutral",
+          "view": "Treasury yields remain relatively stable as the market awaits Fed minutes.",
+          "source": "Kailey Leinz, Bloomberg"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Ernesto Soberón Guzmán",
+          "role": "Cuba Ambassador to the UN",
+          "key_view": "Denies US allegations of offensive weapons and maintains Cuba has the right to defend itself."
+        },
+        {
+          "name": "Mark Esper",
+          "role": "Former US Defense Secretary",
+          "key_view": "The administration's justification for the Cuba strikes is dubious and lacks strategic clarity."
+        },
+        {
+          "name": "David Fetherstonhaugh",
+          "role": "CIO at Vistashares and Principal at DVX Ventures",
+          "key_view": "Investors are cautious about AI, focusing on monetization and the sustainability of capital expenditure."
+        },
+        {
+          "name": "Jake Bleiberg",
+          "role": "Bloomberg News",
+          "key_view": "The Google AI hack is a major concern for cybersecurity experts due to the potential for powerful models to be used as hacking tools."
+        },
+        {
+          "name": "Jeanne Sheehan Zaino",
+          "role": "Democratic Strategist",
+          "key_view": "The public is concerned about AI, and Congress must address the issue of private companies regulating themselves."
+        }
+      ],
+      "catalysts": [
+        "Release of Fed minutes",
+        "February 9 House hearing with CEOs of top AI labs",
+        "January 3, 2027: New Congress takes office",
+        "January 2027: Hyper-scalers to reaffirm guidance"
+      ],
+      "sentiment": "risk-off",
+      "covered_minutes": 96,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-30T23:51:38Z"
+  },
+  {
     "id": "54-zt86vOoA",
     "title": "Minutes Show All Fed Officials Supported December Rate Hike",
     "channel": "Bloomberg Television",
