@@ -1,42 +1,49 @@
 {
-  "narrative": "Markets are navigating year-end volatility driven by a hawkish Federal Reserve outlook and rising bond yields. The 10-year Treasury yield is approaching 5.1%, putting significant pressure on equity valuations. Geopolitical tensions in Cuba and the Middle East are introducing supply-side risks and uncertainty into energy markets. While 2027 earnings growth expectations remain high at 17%, the market is increasingly cautious about potential disappointments. Overall, investors are balancing a higher-for-longer rate environment against persistent inflationary pressures.",
+  "narrative": "Markets are contending with rising bond yields and an assertive Federal Reserve, with investors pricing in two additional rate hikes in early 2027 as the 10-year Treasury yield nears 5.1%. Equities face a crosscurrent of resilient economic momentum against elevated 2027 earnings hurdles and rising credit spreads. Tech sentiment is pressured by heavy AI cash burn and debt issuance, even as cybersecurity spending surges following recent breaches. Meanwhile, geopolitics remains a focal point due to US-Cuba diplomatic tensions and shipping risks in the Strait of Hormuz. Energy markets are caught between these geopolitical supply vulnerabilities and downward pressure from expanding inventory stockpiles.",
   "regime": "mixed",
   "assets": {
     "Nasdaq": {
-      "bias": "bearish",
-      "why": "Drew Pettit of Roundhill Investments notes that tech stocks are reacting negatively to tightening credit market conditions and concerns regarding AI-related capital expenditure."
+      "bias": "mixed",
+      "why": "Drew Pettit of Roundhill Investments views tech as bearish due to credit market conditions and AI capex concerns, while Sarah Kunst of Cleo Capital sees a mixed outlook citing valuation risks and regulatory headwinds balanced against robust cybersecurity spending."
     },
     "S&P 500": {
-      "bias": "mixed",
-      "why": "Anchors report that equities are showing resilience but face significant headwinds from rising bond yields and high earnings expectations."
+      "bias": "bullish",
+      "why": "Kevin Mahn of Hennion & Walsh and JoAnne Bianco of BondBloxx hold a bullish outlook driven by economic resilience and projected high single-digit 2027 gains, though show anchors note pressure from 5.1% yields and lofty 17% earnings expectations."
     },
     "Gold": {
       "bias": "neutral",
-      "why": "Gold was not covered in the provided notes."
+      "why": "Gold was not covered in the broadcasts."
     },
     "Oil": {
-      "bias": "mixed",
-      "why": "Amrita Sen of Energy Aspects notes that prices remain fragile and sensitive to geopolitical shocks despite downward pressure on demand."
+      "bias": "bearish",
+      "why": "Show anchors note prices are declining under pressure from growing stockpiles, though Amrita Sen of Energy Aspects characterizes oil as fragile and sensitive to geopolitical disruptions in the Strait of Hormuz and Cuba."
     }
   },
   "priced_in": [
-    "Two additional 25-basis-point Fed rate hikes in Q1 2027",
-    "Higher-for-longer interest rate environment",
+    "Two 25-basis-point Fed rate hikes in Q1 2027 / by March 2027 (90% probability next month)",
+    "A higher-for-longer interest rate environment with the 10-year Treasury approaching 5.1%",
+    "Deceleration in earnings growth for 2027 compared to 2026 alongside a high 17% corporate earnings baseline",
     "Geopolitical risk premium in energy markets",
-    "Flight to quality sentiment amid year-end liquidity concerns"
+    "Flight-to-quality sentiment and continued volatility linked to AI development and cybersecurity threats"
   ],
   "debates": [
-    "The sustainability of 17% corporate earnings growth for 2027 versus the reality of rising yields and cooling global growth expectations."
+    "Equity resilience vs. rate drag: Kevin Mahn and JoAnne Bianco expect high single-digit equity gains on economic strength, whereas anchors warn that near-5.1% yields and ambitious 17% earnings growth targets leave stocks vulnerable.",
+    "Oil supply threats vs. inventory builds: Amrita Sen emphasizes price sensitivity to geopolitical shocks in Cuba and the Strait of Hormuz, while anchors point to downward pressure from rising stockpiles.",
+    "AI fundamentals: Robust long-term infrastructure and cybersecurity demand contrasted against high corporate cash burn rates and increased tech debt issuance."
   ],
   "watch_next": [
-    "Fed FOMC minutes",
-    "Upcoming payroll and jobless claims data",
-    "US airline flight schedule updates regarding Cuba",
-    "2027 corporate earnings reports"
+    "December FOMC minutes release",
+    "Upcoming US payroll and jobless claims data",
+    "January 27th Senate Foreign Affairs Committee hearing",
+    "February 9th Congressional hearing on AI safety",
+    "March 19th budget deadline",
+    "2027 corporate earnings reports",
+    "US airline flight schedule updates regarding Cuba"
   ],
-  "generated_at": "2026-12-30T07:43:33Z",
+  "generated_at": "2026-12-30T23:35:37Z",
   "based_on": [
+    "JU2a9g8xR-4",
     "yv0R3Drkubk"
   ],
-  "model": "gemini-3.1-flash-lite"
+  "model": "gemini-3.8-flash"
 }

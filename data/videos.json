@@ -1,5 +1,110 @@
 [
   {
+    "id": "JU2a9g8xR-4",
+    "title": "Bloomberg Surveillance 12/30/2026",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-30T15:58:59Z",
+    "live": "none",
+    "minutes": 144.2,
+    "thumbnail": "https://i.ytimg.com/vi/JU2a9g8xR-4/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=JU2a9g8xR-4",
+    "notes": {
+      "headline": "Markets eye Fed minutes and 2027 outlook amid AI security and geopolitical risks",
+      "summary": "Markets are navigating a hawkish Fed outlook and AI-related security concerns as 2026 concludes with an 8% gain for equities. Investors are focused on the upcoming FOMC minutes to gauge the path of interest rates, with expectations for further hikes in early 2027. While tech and cybersecurity remain key drivers, analysts emphasize the need for diversification to manage potential volatility and recession risks in the coming year.",
+      "key_takeaways": [
+        "Cybersecurity stocks are rallying following security breaches, becoming a critical area of corporate spending.",
+        "The Fed is expected to maintain a hawkish stance, with markets pricing in rate hikes for early 2027.",
+        "2027 is viewed as a year requiring diversification beyond large-cap tech to navigate potential volatility.",
+        "AI infrastructure spending remains robust, though high cash burn rates at some AI firms are raising valuation concerns.",
+        "Geopolitical tensions, including US-Cuba relations and Middle East shipping risks, remain significant market headwinds.",
+        "US recession odds are estimated at 25% within the next year if aggressive rate hikes continue."
+      ],
+      "macro": [
+        "Fed expected to remain hawkish; markets price in a 90% chance of a 25bps hike next month.",
+        "Recession probability estimated at 25% within one year due to rapid tightening.",
+        "Geopolitical risks include US-Cuba relations, Iran, and shipping disruptions in the Strait of Hormuz.",
+        "US Strategic Petroleum Reserve levels are at historic lows, requiring replenishment."
+      ],
+      "priced_in": [
+        "Two rate hikes by March 2027.",
+        "A 'higher for longer' interest rate environment.",
+        "Continued volatility related to AI development and cybersecurity threats.",
+        "Deceleration in earnings growth for 2027 compared to 2026."
+      ],
+      "fundamentals": [
+        "Take-Two Interactive growth driven by 15 major franchises and fiscal discipline.",
+        "Tech companies increasing cybersecurity budgets due to AI-related threats.",
+        "Oil prices under pressure from growing stockpiles despite supply chain vulnerabilities.",
+        "Utilities face interest rate headwinds but benefit from long-term AI infrastructure demand."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "bullish",
+          "view": "Resilient US economy supports a positive outlook with expected high single-digit gains for 2027.",
+          "source": "Kevin Mahn, Hennion & Walsh; JoAnne Bianco, BondBloxx"
+        },
+        {
+          "asset": "Rates",
+          "bias": "bullish",
+          "view": "Yields are moving higher as the market prices in a more hawkish Fed stance.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Oil",
+          "bias": "bearish",
+          "view": "Prices are declining due to reports of growing stockpiles despite geopolitical supply risks.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Nasdaq 100",
+          "bias": "mixed",
+          "view": "Sector faces valuation risks and regulatory headwinds despite strength in cybersecurity.",
+          "source": "Sarah Kunst, Cleo Capital"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Kevin Mahn",
+          "role": "President & CIO, Hennion & Walsh Asset Management",
+          "key_view": "Investors should incorporate diversification in 2027 to navigate expected volatility in AI and tech."
+        },
+        {
+          "name": "Strauss Zelnick",
+          "role": "CEO, Take-Two Interactive",
+          "key_view": "Fiscal discipline and creative franchises are essential for corporate turnarounds and growth."
+        },
+        {
+          "name": "Sarah Kunst",
+          "role": "Founder & General Partner, Cleo Capital",
+          "key_view": "AI companies face unsustainable valuations and funding challenges alongside regulatory scrutiny."
+        },
+        {
+          "name": "Holly Liss",
+          "role": "Head of US Technical Analysis, BTG Pactual",
+          "key_view": "Rapid Fed hikes could potentially tip the US economy into a recession."
+        },
+        {
+          "name": "Ellen Wald",
+          "role": "Senior Fellow, Atlantic Council",
+          "key_view": "Geopolitical risks in the Persian Gulf and Florida Straits are creating supply chain vulnerabilities."
+        }
+      ],
+      "catalysts": [
+        "December FOMC minutes release",
+        "February 9th Congressional hearing on AI safety",
+        "January 27th Senate Foreign Affairs Committee hearing",
+        "March 19th budget deadline"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 144,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-30T23:31:50Z"
+  },
+  {
     "id": "yv0R3Drkubk",
     "title": "Bloomberg Surveillance 12/29/2026",
     "channel": "Bloomberg Television",
