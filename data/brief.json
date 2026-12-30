@@ -1,46 +1,42 @@
 {
-  "narrative": "Markets are navigating a year-end transition characterized by a broadening rally beyond tech, even as concerns over AI infrastructure spending and regulatory scrutiny intensify. While the U.S. economy shows resilience, the Federal Reserve's path remains a focal point with expectations of back-to-back rate hikes in early 2027. Elevated 10-year Treasury yields near 5% continue to act as a headwind for equity multiples, pressuring high-growth sectors. Investors are increasingly shifting their focus from broad AI optimism to fundamental earnings power and corporate margin sustainability. Overall, the market is balancing a soft-landing narrative against the risks of persistent inflation and policy-mistake potential.",
+  "narrative": "Markets are navigating year-end volatility driven by a hawkish Federal Reserve outlook and rising bond yields. The 10-year Treasury yield is approaching 5.1%, putting significant pressure on equity valuations. Geopolitical tensions in Cuba and the Middle East are introducing supply-side risks and uncertainty into energy markets. While 2027 earnings growth expectations remain high at 17%, the market is increasingly cautious about potential disappointments. Overall, investors are balancing a higher-for-longer rate environment against persistent inflationary pressures.",
   "regime": "mixed",
   "assets": {
     "Nasdaq": {
-      "bias": "mixed",
-      "why": "The index shows strong momentum and reached a one-month high, but faces near-term pressure from chipmaker weakness, AI capex scrutiny, and higher interest rates."
+      "bias": "bearish",
+      "why": "Drew Pettit of Roundhill Investments notes that tech stocks are reacting negatively to tightening credit market conditions and concerns regarding AI-related capital expenditure."
     },
     "S&P 500": {
-      "bias": "bullish",
-      "why": "The index is benefiting from a broadening relief rally across consumer, energy, and cyclical sectors, with strategists viewing mid-teens earnings growth as long-term support."
+      "bias": "mixed",
+      "why": "Anchors report that equities are showing resilience but face significant headwinds from rising bond yields and high earnings expectations."
     },
     "Gold": {
-      "bias": "bullish",
-      "why": "Lisa Shalett of Morgan Stanley Wealth Management favors gold as a key component of alternative investments within a diversified portfolio."
+      "bias": "neutral",
+      "why": "Gold was not covered in the provided notes."
     },
     "Oil": {
-      "bias": "neutral",
-      "why": "Brent crude trades near $90 with persistent geopolitical tensions, though moderating energy prices are helping to alleviate inflation pressures."
+      "bias": "mixed",
+      "why": "Amrita Sen of Energy Aspects notes that prices remain fragile and sensitive to geopolitical shocks despite downward pressure on demand."
     }
   },
   "priced_in": [
-    "Two additional Fed rate hikes in early 2027",
-    "Resilient economic growth despite higher-for-longer interest rates",
-    "Consensus earnings growth expectations of 14% to mid-teens for 2027",
-    "A more selective approach to AI valuations"
+    "Two additional 25-basis-point Fed rate hikes in Q1 2027",
+    "Higher-for-longer interest rate environment",
+    "Geopolitical risk premium in energy markets",
+    "Flight to quality sentiment amid year-end liquidity concerns"
   ],
   "debates": [
-    "Whether the Fed will deliver back-to-back hikes in January and March versus a more dovish path",
-    "The sustainability of high profit margins in tech given the rising capital costs for AI infrastructure",
-    "The impact of potential AI regulation and chip export controls on tech governance"
+    "The sustainability of 17% corporate earnings growth for 2027 versus the reality of rising yields and cooling global growth expectations."
   ],
   "watch_next": [
-    "University of Michigan Consumer Sentiment (Dec 21)",
-    "PCE price data (Dec 23)",
-    "Jobless claims (Dec 24)",
-    "January hyperscaler earnings and 2027 capex guidance"
+    "Fed FOMC minutes",
+    "Upcoming payroll and jobless claims data",
+    "US airline flight schedule updates regarding Cuba",
+    "2027 corporate earnings reports"
   ],
-  "generated_at": "2026-12-19T13:45:37Z",
+  "generated_at": "2026-12-30T07:43:33Z",
   "based_on": [
-    "FfsjCVPPrxc",
-    "g1sGfyFmWuE",
-    "uQ7dKIzwx2E"
+    "yv0R3Drkubk"
   ],
   "model": "gemini-3.1-flash-lite"
 }

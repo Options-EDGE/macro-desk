@@ -1,5 +1,110 @@
 [
   {
+    "id": "yv0R3Drkubk",
+    "title": "Bloomberg Surveillance 12/29/2026",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-29T15:40:30Z",
+    "live": "none",
+    "minutes": 144.3,
+    "thumbnail": "https://i.ytimg.com/vi/yv0R3Drkubk/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=yv0R3Drkubk",
+    "notes": {
+      "headline": "Markets face year-end volatility from rising bond yields, geopolitical tensions, and Fed rate expectations",
+      "summary": "Financial markets are ending 2026 under pressure from rising global bond yields and geopolitical instability, specifically in Cuba and the Strait of Hormuz. Investors are navigating a restrictive Federal Reserve policy path, with expectations for further rate hikes in early 2027. While 2027 earnings growth forecasts remain high, market participants are increasingly cautious about margin sustainability, credit market conditions, and the potential for economic slowdowns.",
+      "key_takeaways": [
+        "The Federal Reserve is expected to implement two additional 25-basis-point rate hikes in Q1 2027.",
+        "Geopolitical tensions in Cuba and the Middle East are creating supply-side risks and market uncertainty.",
+        "Equity markets face headwinds from rising bond yields, with the 10-year Treasury yield approaching 5.1%.",
+        "Earnings growth expectations for 2027 are high at 17%, creating a risk of volatility if companies disappoint.",
+        "Airline and travel sectors are experiencing short-term disruption due to the US-Cuba diplomatic standoff.",
+        "Credit spreads have widened, offering better compensation for risk but signaling increased caution."
+      ],
+      "macro": [
+        "Fed expected to hike rates twice in Q1 2027 to combat persistent inflation.",
+        "Geopolitical risks in Cuba and the Strait of Hormuz are impacting global sentiment and energy supply chains.",
+        "Labor market remains steady but is being closely monitored for signs of cooling.",
+        "Global growth expectations are moderating for 2027."
+      ],
+      "priced_in": [
+        "Two additional Fed rate hikes in early 2027.",
+        "Higher-for-longer interest rate environment.",
+        "Geopolitical risk premium in energy markets.",
+        "Flight to quality sentiment amid year-end liquidity concerns."
+      ],
+      "fundamentals": [
+        "Corporate earnings growth projected at 17% for 2027, significantly above historical averages.",
+        "Energy sector maintains disciplined capital expenditure despite supply-side threats.",
+        "Tech and AI-related firms are increasing debt issuance, shifting traditional market patterns.",
+        "Data center industry faces infrastructure and power supply constraints."
+      ],
+      "assets": [
+        {
+          "asset": "Rates",
+          "bias": "bullish",
+          "view": "Bond yields are trending higher globally, with the 10-year Treasury yield nearing 5.1%.",
+          "source": "anchors"
+        },
+        {
+          "asset": "S&P 500",
+          "bias": "mixed",
+          "view": "Equities are showing resilience but face pressure from rising yields and high earnings expectations.",
+          "source": "anchors"
+        },
+        {
+          "asset": "Oil",
+          "bias": "mixed",
+          "view": "Prices remain fragile and sensitive to geopolitical shocks despite downward pressure on demand.",
+          "source": "Amrita Sen, Energy Aspects"
+        },
+        {
+          "asset": "Nasdaq 100",
+          "bias": "bearish",
+          "view": "Tech stocks are reacting negatively to credit market conditions and AI-related capex concerns.",
+          "source": "Drew Pettit, Roundhill Investments"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Karen Manna",
+          "role": "Fixed Income Strategist, Federated Hermes",
+          "key_view": "The Fed will likely hike rates twice in Q1 2027, and equity markets are showing resilience to these pressures."
+        },
+        {
+          "name": "Victoria Fernandez",
+          "role": "Chief Market Strategist, Crossmark Global Investments",
+          "key_view": "The market has set a very high bar for 2027 earnings, and any disappointment could trigger significant volatility."
+        },
+        {
+          "name": "Amrita Sen",
+          "role": "Founder, Energy Aspects",
+          "key_view": "Shorting crude oil is a dangerous trade given persistent geopolitical risks and supply-side vulnerabilities."
+        },
+        {
+          "name": "Drew Pettit",
+          "role": "Chief Investment Strategist, Roundhill Investments",
+          "key_view": "Credit markets are the primary indicator for equities, and rising yields are a concern for margin expansion."
+        },
+        {
+          "name": "Rafael Ch",
+          "role": "Partner and Senior Analyst, Signum Global Advisors",
+          "key_view": "The US-Cuba standoff is unlikely to escalate into direct conflict but could trigger a significant migration crisis."
+        }
+      ],
+      "catalysts": [
+        "Fed FOMC minutes",
+        "Upcoming payroll and jobless claims data",
+        "US airline flight schedule updates regarding Cuba",
+        "2027 corporate earnings reports"
+      ],
+      "sentiment": "mixed",
+      "covered_minutes": 144,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2026-12-30T07:40:50Z"
+  },
+  {
     "id": "g1sGfyFmWuE",
     "title": "Wall Street Rally Broadens as Consumer & Energy Stocks Lead",
     "channel": "Bloomberg Television",
