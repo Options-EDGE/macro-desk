@@ -1,50 +1,51 @@
 {
-  "narrative": "Markets are trading under pressure from a hawkish Federal Reserve, rising bond yields with the 10-year Treasury yield hovering near 5.06% to 5.1%, and thin year-end liquidity. Fed minutes revealed that some officials considered a 50 bps hike in December, with markets now bracing for further tightening early in 2027 as inflation progress stalls. Geopolitical tensions involving US-Cuba relations and Middle East shipping disruptions in the Strait of Hormuz are dampening risk appetite. Meanwhile, tech and semiconductor valuations face scrutiny amid AI lab cyberattacks, cash burn concerns, and infrastructure constraints.",
+  "narrative": "Markets are finishing the year under heavy pressure, with both the S&P 500 and Nasdaq heading toward their weakest fourth quarter since 2018. Federal Reserve minutes revealed unanimous support for December's rate hike—with some officials even considering a 50-basis-point move—signaling a higher-for-longer regime as AI investments increasingly fuel PCE inflation. Concurrently, US 10-year Treasury yields have surged past 5%, while initial jobless claims at 188,000 underscore persistent labor market resilience that could warrant further policy tightening. Geopolitical tensions are simultaneously escalating due to potential US military strikes on Iran and friction surrounding Cuba, propelling Brent crude toward $90 despite rising inventory data. In response, equities face severe valuation compression led by semiconductors, compounded by fresh US trade restrictions including copper tariffs and Chinese vehicle bans.",
   "regime": "risk-off",
   "assets": {
     "Nasdaq": {
       "bias": "bearish",
-      "view": "Under pressure from high valuations, semiconductor weakness like Nvidia, and concerns over AI capex and cyber threats noted by anchors and Drew Pettit, despite selective cybersecurity strength cited by Sarah Kunst."
+      "why": "Dani Burger notes tech shares are pacing year-end declines as markets digest higher yields, AI security threats, and decelerating earnings. Sarah Kunst warns of valuation overhangs and high cash burn rates, even as Dan Ives argues hyperscalers are mispriced opportunities."
     },
     "S&P 500": {
-      "bias": "mixed",
-      "view": "Faces broad downward pressure from elevated bond yields and high earnings expectations according to anchors, though Kevin Mahn and JoAnne Bianco see high single-digit gains in 2027 backed by economic resilience."
+      "bias": "bearish",
+      "why": "Dani Burger highlights that the index is closing out its worst fourth quarter since 2018 amid tighter financial conditions and yields above 5%. Cameron Dawson cautions that ongoing Fed tightening will force deeper valuation pullbacks, outweighing the optimistic single-digit 2027 gain outlook from Kevin Mahn and JoAnne Bianco."
     },
     "Gold": {
       "bias": "neutral",
-      "view": "Gold was not covered in the provided notes."
+      "why": "Gold was not covered in the provided notes."
     },
     "Oil": {
       "bias": "mixed",
-      "view": "Brent crude is volatile and fragile as geopolitical supply risks in Cuba and the Middle East clash with growing stockpiles and demand concerns, as noted by Amrita Sen and anchors."
+      "why": "Guy Johnson reports crude is surging toward $90 per barrel due to imminent risks of US military strikes on Iran and Middle East disruptions. However, Bloomberg anchors observe downward pressure stemming from expanding stockpiles and projections of a 2.5 million barrel-per-day supply surplus in 2027."
     }
   },
   "priced_in": [
-    "Two Fed rate hikes in early 2027 (by March 2027) with a 90% chance of a 25bps hike next month",
-    "A higher-for-longer interest rate environment",
-    "Geopolitical risk premium in energy markets and thin year-end liquidity volatility",
-    "Consensus that the labor market is currently not a source of inflation risk"
+    "A higher-for-longer Fed interest rate path, including a 90% chance of a 25bps hike next month and two rate hikes by March 2027",
+    "Consensus expectation of 50% semiconductor earnings growth in 2027, followed by deceleration to 30% in 2028",
+    "Short-position building in oil markets despite elevated geopolitical risk premiums",
+    "Consensus that the labor market is currently not a primary source of inflation risk",
+    "Broad deceleration in corporate earnings growth for 2027 compared to 2026"
   ],
   "debates": [
-    "S&P 500 direction: broad-based weakness from rising yields and lofty 17% earnings forecasts vs. resilient economic growth supporting high single-digit 2027 gains (Kevin Mahn, JoAnne Bianco)",
-    "Oil fundamentals: supply chain disruptions and Strait of Hormuz/Cuba geopolitical threats vs. downward demand pressure and growing stockpiles (Amrita Sen vs. anchors)",
-    "AI/Tech outlook: continued valuation risk, debt issuance, and high cash burn vs. resilient spending and surging cybersecurity demand (Drew Pettit vs. Sarah Kunst)"
+    "Equity valuation resilience vs. Fed tightening: Cameron Dawson argues higher rates will force further equity multiples compression, while Kevin Mahn and JoAnne Bianco argue economic resilience will yield high single-digit equity gains in 2027.",
+    "Big Tech and AI trajectory: Sarah Kunst warns of heavy AI cash burn and regulatory headwinds, whereas Dan Ives sees oversold, mispriced opportunities in hyperscalers and software.",
+    "Oil market fundamentals vs. geopolitics: Guy Johnson highlights price spikes driven by potential strikes on Iran, whereas other commentators point to growing stockpiles and a 2027 projected supply overhang of 2.5 million bpd."
   ],
   "watch_next": [
-    "Release of December FOMC minutes",
-    "January 3, 2027: New Congress takes office",
+    "January 1, 2027: US 15% tariff on refined copper imports takes effect",
+    "January 3, 2027: New US Congress takes office",
+    "Next week / January 2027: CES in Las Vegas featuring Nvidia product guidance, alongside hyperscalers updating guidance",
+    "Upcoming: Release of Tesla Q4 vehicle delivery figures (projected >481,000 units)",
     "January 27, 2027: Senate Foreign Affairs Committee hearing",
-    "February 9, 2027: Congressional / House hearing with CEOs of top AI labs on AI safety",
-    "March 19, 2027: US budget deadline",
-    "Upcoming PCE numbers, payroll, and jobless claims data",
-    "January 2027: Hyper-scalers guidance reaffirmations"
+    "February 9, 2027: Congressional House hearing with CEOs of top AI labs on AI safety",
+    "March 19, 2027: US federal budget deadline"
   ],
-  "generated_at": "2026-12-30T23:52:29Z",
+  "generated_at": "2027-01-01T09:22:09Z",
   "based_on": [
+    "0Kie_HsBPE0",
     "d8EfEBJF9d8",
     "54-zt86vOoA",
-    "JU2a9g8xR-4",
-    "yv0R3Drkubk"
+    "JU2a9g8xR-4"
   ],
   "model": "gemini-3.8-flash"
 }

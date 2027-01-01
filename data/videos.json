@@ -1,5 +1,158 @@
 [
   {
+    "id": "0Kie_HsBPE0",
+    "title": "Bloomberg Surveillance 12/31/2026",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-31T16:06:58Z",
+    "live": "none",
+    "minutes": 144.2,
+    "thumbnail": "https://i.ytimg.com/vi/0Kie_HsBPE0/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=0Kie_HsBPE0",
+    "notes": {
+      "headline": "Markets face year-end drop as rising yields, surging oil, and Iran risks weigh on sentiment",
+      "summary": "U.S. equities are ending 2026 under selling pressure, with the S&P 500 and Nasdaq 100 on track for their worst fourth quarter since 2018. Markets are contending with rising Treasury yields, higher-for-longer Federal Reserve policy expectations, and surging energy prices stoked by potential U.S. military strikes on Iran. Labor market data showed continued resilience with weekly jobless claims at 188,000, supporting the Fed's push to keep financial conditions tight. Meanwhile, newly enacted trade restrictions, including tariffs on refined copper and a ban on Chinese vehicles, add further uncertainty heading into 2027.",
+      "key_takeaways": [
+        "S&P 500 and Nasdaq 100 face broad year-end declines, capping their weakest fourth quarter since 2018.",
+        "US 10-year Treasury yields rose above 5%, touching their highest levels since October and weighing on valuations.",
+        "Crude oil rallied sharply with Brent nearing $90 a barrel on heightened fears of US military strikes on Iran.",
+        "Fed minutes confirmed unanimous backing for rate hikes, with policymakers open to further tightening if inflation persists.",
+        "US weekly initial jobless claims printed at 188,000, slightly below expectations and highlighting labor resilience.",
+        "New US trade measures were rolled out, including a 15% tariff on refined copper imports and a 15-year ban on Chinese vehicles.",
+        "Cameron Dawson warned that ongoing Fed tightening could force deeper equity valuation pullbacks, while Dan Ives sees mispriced opportunities in hyperscalers and software."
+      ],
+      "macro": [
+        "Fed minutes showed unanimous support for December rate hikes, with officials noting larger hikes may be required if inflation remains stubborn.",
+        "Fed Governor Christopher Waller highlighted forward communication as a primary tool to influence market rates and meet the Fed's dual mandate.",
+        "US 10-year Treasury yields climbed above 5%, hitting their highest levels since October.",
+        "US weekly jobless claims fell to 188,000 versus the 190,000 consensus estimate, confirming labor market strength.",
+        "Geopolitical risks escalated amid reports of potential renewed US military strikes targeting Iran's nuclear and strategic infrastructure.",
+        "Trade policy tensions rose as the US enacted a 15-year ban on Chinese vehicles and set a 15% tariff on refined copper imports taking effect January 1st."
+      ],
+      "priced_in": [
+        "Markets are pricing in a higher-for-longer interest rate path and potential further Fed tightening in early 2027.",
+        "Consensus expects semiconductor earnings growth of 50% in 2027, followed by a deceleration to 30% in 2028.",
+        "Analysts note short-building in oil markets despite geopolitical risk premiums driving spot prices higher.",
+        "Investors are pricing in soggy sentiment and valuation headwinds across risk assets entering the new year."
+      ],
+      "fundamentals": [
+        "Crude prices surged on Middle East disruption concerns, despite expectations that global oil supply may exceed demand by 2.5 million barrels per day in 2027.",
+        "Refined copper prices advanced sharply ahead of the 15% US tariff implementation.",
+        "Semiconductor stocks drive the bulk of S&P 500 earnings growth, making broader indices vulnerable to tech capex and delivery slowdowns.",
+        "Hyperscalers are projected to increase capital expenditures in 2027, potentially pushing free cash flows deeper into negative territory.",
+        "Tesla Q4 vehicle deliveries are projected to surpass 481,000 units, potentially breaking a two-year slump.",
+        "Cybersecurity equities gained after a major breach at Google, while utilities faced valuation pressure as investor composition shifted."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "bearish",
+          "view": "The index is heading for its worst fourth quarter since 2018 amid rising yields and tighter financial conditions.",
+          "source": "Dani Burger, Bloomberg"
+        },
+        {
+          "asset": "Nasdaq 100",
+          "bias": "bearish",
+          "view": "Tech shares are leading year-end declines as markets reassess earnings deceleration and AI valuations.",
+          "source": "Dani Burger, Bloomberg"
+        },
+        {
+          "asset": "Rates",
+          "bias": "bullish",
+          "view": "Yields are moving higher across the curve, with the 10-year yield climbing above 5% to October highs.",
+          "source": "Dani Burger, Bloomberg"
+        },
+        {
+          "asset": "Oil",
+          "bias": "bullish",
+          "view": "Crude prices are surging toward $90 per barrel driven by threats of US military strikes on Iran.",
+          "source": "Guy Johnson, Bloomberg"
+        },
+        {
+          "asset": "Nasdaq",
+          "bias": "bullish",
+          "view": "Long-term growth is supported by strategic transformation into an AI- and cloud-driven multi-asset infrastructure venue.",
+          "source": "Adena Friedman, Nasdaq CEO"
+        },
+        {
+          "asset": "Other: Copper",
+          "bias": "bullish",
+          "view": "Copper prices are rallying sharply ahead of new US import tariffs taking effect.",
+          "source": "anchors"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Cameron Dawson",
+          "role": "Chief Investment Officer, NewEdge Wealth",
+          "key_view": "If the Fed continues to target tightening financial conditions, equity valuations face additional downside risk."
+        },
+        {
+          "name": "Col. Wayne Sanders",
+          "role": "Bloomberg Intelligence",
+          "key_view": "US military strikes against Iran are likely to remain targeted and focused on strategic installations like the nuclear program."
+        },
+        {
+          "name": "Adena Friedman",
+          "role": "CEO, Nasdaq",
+          "key_view": "Nasdaq is driving a 10-year strategic shift toward an AI-, cloud-, and technology-centered multi-asset exchange venue."
+        },
+        {
+          "name": "Amy Wu Silverman",
+          "role": "Head of Derivatives Strategy, RBC Capital Markets",
+          "key_view": "Cross-sector AI adoption is scrambling traditional correlations, creating a fragile market environment where risk is hard to price."
+        },
+        {
+          "name": "Elizabeth Renter",
+          "role": "Senior Director of Economic Insights, Life360",
+          "key_view": "Consumer spending remains resilient but is increasingly sustained by debt accumulation under persistent inflation."
+        },
+        {
+          "name": "Sylvia Jablonski",
+          "role": "CIO, Defiance ETFs",
+          "key_view": "Reset valuations and durable corporate earnings could position 2027 as a strong year for AI infrastructure equities."
+        },
+        {
+          "name": "Christopher Waller",
+          "role": "Federal Reserve Governor",
+          "key_view": "Policymaker communication serves as a powerful instrument to guide market interest rates toward dual-mandate goals."
+        },
+        {
+          "name": "Dan Ives",
+          "role": "Senior Managing Director, Yorkville Ives & Co",
+          "key_view": "Year-end market volatility has created mispriced opportunities across hyperscalers, cybersecurity, and enterprise software."
+        },
+        {
+          "name": "Jensen Huang",
+          "role": "CEO & Co-Founder, Nvidia",
+          "key_view": "AI deployment will ultimately generate more employment than it displaces by demanding substantial new infrastructure buildouts."
+        },
+        {
+          "name": "Sean Cudahy",
+          "role": "Senior Aviation Reporter, The Points Guy",
+          "key_view": "Airlines have managed to pass on higher operating costs, but consumer willingness to absorb fare increases will be tested in 2027."
+        },
+        {
+          "name": "David Welch",
+          "role": "Reporter, Bloomberg News",
+          "key_view": "The US ban on Chinese automobiles provides domestic carmakers a 15-year window to close the competitive gap."
+        }
+      ],
+      "catalysts": [
+        "January 1st: US 15% tariff on refined copper imports takes effect.",
+        "Next week: CES in Las Vegas, featuring tech sector and Nvidia product guidance.",
+        "Upcoming release of Tesla Q4 vehicle delivery figures.",
+        "Potential escalation or execution of US strikes against Iranian strategic assets.",
+        "Q1 2027 economic data and subsequent Federal Reserve policy decisions."
+      ],
+      "sentiment": "risk-off",
+      "covered_minutes": 144,
+      "partial": false
+    },
+    "model": "gemini-3.8-flash",
+    "manual": true,
+    "processed_at": "2027-01-01T09:21:46Z"
+  },
+  {
     "id": "d8EfEBJF9d8",
     "title": "US Probes Source of Purported Cuban Weapons",
     "channel": "Bloomberg Television",
