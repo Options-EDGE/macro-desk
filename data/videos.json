@@ -1,5 +1,109 @@
 [
   {
+    "id": "ly0Wa9wtWzU",
+    "title": "Iran Warns It's Prepared for Renewed War",
+    "channel": "Bloomberg Television",
+    "published": "2026-12-31T20:21:33Z",
+    "live": "none",
+    "minutes": 95.8,
+    "thumbnail": "https://i.ytimg.com/vi/ly0Wa9wtWzU/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ly0Wa9wtWzU",
+    "notes": {
+      "headline": "Markets end 2026 on risk-off note amid Iran military threats and copper tariffs",
+      "summary": "Financial markets are closing 2026 with a risk-off tone as investors digest reports of potential US military strikes against Iran and Cuba. The implementation of a 15% tariff on refined copper has triggered a surge in commodity prices, while inflationary concerns have pushed the 10-year Treasury yield above 5% for the first time since 2001. These geopolitical and economic pressures are weighing on major indices, with analysts shifting focus toward AI monetization and the potential for increased volatility in 2027.",
+      "key_takeaways": [
+        "President Trump is reportedly weighing military strikes against Iran and Cuba.",
+        "The US is imposing a 15% tariff on refined copper, causing a 10% price spike.",
+        "The 10-year Treasury yield has climbed to approximately 5.19%, the highest level since 2001.",
+        "S&P 500 and Nasdaq 100 are extending losses for the fourth consecutive day.",
+        "Brent crude prices surged nearly 7% to over $90/barrel due to geopolitical tensions.",
+        "Investors are shifting from rewarding AI ambition to demanding accountability and monetization."
+      ],
+      "macro": [
+        "Geopolitical instability in the Middle East and Western Hemisphere is driving market volatility.",
+        "Inflationary pressures are resurfacing, pushing yields higher across the curve.",
+        "Cybersecurity is identified as a major domestic risk for 2027 with potential for economic disruption.",
+        "The Fed is expected to continue tightening, with some analysts anticipating two additional rate hikes in early 2027."
+      ],
+      "priced_in": [
+        "Market participants are pricing in a risk-off environment due to geopolitical and trade uncertainties.",
+        "Consensus expects the 10-year Treasury yield to remain elevated around 5% in 2027.",
+        "Investors are pricing in increased scrutiny on AI infrastructure spending."
+      ],
+      "fundamentals": [
+        "Brent crude is up nearly 7% to $90/barrel, driven by geopolitical tensions.",
+        "Copper prices are spiking due to tariffs, though high US inventories may provide a ceiling.",
+        "AI infrastructure spending remains a focus, with Micron and other suppliers benefiting from data center demand.",
+        "Snap reached a $500 million settlement with 34 states over child safety claims."
+      ],
+      "assets": [
+        {
+          "asset": "S&P 500",
+          "bias": "bearish",
+          "view": "The index is facing a difficult year-end finish with four consecutive days of losses.",
+          "source": "Norah Mulinda, Bloomberg"
+        },
+        {
+          "asset": "Oil",
+          "bias": "bullish",
+          "view": "Prices are surging due to the threat of renewed conflict in the Middle East.",
+          "source": "Kailey Leinz, Bloomberg"
+        },
+        {
+          "asset": "Rates",
+          "bias": "bearish",
+          "view": "The 10-year Treasury yield has risen to 5.19%, indicating significant upward pressure on borrowing costs.",
+          "source": "Kailey Leinz, Bloomberg"
+        },
+        {
+          "asset": "Other: Copper",
+          "bias": "bullish",
+          "view": "Prices are spiking 10% following the announcement of a 15% tariff on refined copper.",
+          "source": "Norah Mulinda, Bloomberg"
+        }
+      ],
+      "guests": [
+        {
+          "name": "Wendy Benjaminson",
+          "role": "National Security Coverage, Bloomberg News",
+          "key_view": "President Trump is actively considering military options against Iran but has not yet made a final decision."
+        },
+        {
+          "name": "Eric Rosengren",
+          "role": "Former Boston Fed President",
+          "key_view": "The Fed may need to hike rates at the next meeting due to persistent inflation and geopolitical risks."
+        },
+        {
+          "name": "Brian Moynihan",
+          "role": "Chairman & CEO, Bank of America",
+          "key_view": "Bank of America is aggressively financing AI infrastructure while maintaining a focus on banking affordability."
+        },
+        {
+          "name": "Mike McGlone",
+          "role": "Senior Commodity Strategist, Bloomberg Intelligence",
+          "key_view": "Copper tariffs are likely to cause a price peak rather than a sustained rally due to high US inventories."
+        },
+        {
+          "name": "Rick Davis",
+          "role": "Republican Strategist, Stonecourt Capital Partner",
+          "key_view": "The biggest geopolitical risk for 2027 is the potential for a massive cyberattack on US infrastructure."
+        }
+      ],
+      "catalysts": [
+        "January 1: Implementation of 15% copper tariffs",
+        "January 2: New chip export restrictions take effect",
+        "January 3: New US Congress sworn in",
+        "Ongoing geopolitical developments in Iran and Cuba"
+      ],
+      "sentiment": "risk-off",
+      "covered_minutes": 96,
+      "partial": false
+    },
+    "model": "gemini-3.1-flash-lite",
+    "manual": true,
+    "processed_at": "2027-01-01T09:27:08Z"
+  },
+  {
     "id": "0Kie_HsBPE0",
     "title": "Bloomberg Surveillance 12/31/2026",
     "channel": "Bloomberg Television",

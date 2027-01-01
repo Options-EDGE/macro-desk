@@ -1,51 +1,50 @@
 {
-  "narrative": "Markets are finishing the year under heavy pressure, with both the S&P 500 and Nasdaq heading toward their weakest fourth quarter since 2018. Federal Reserve minutes revealed unanimous support for December's rate hike—with some officials even considering a 50-basis-point move—signaling a higher-for-longer regime as AI investments increasingly fuel PCE inflation. Concurrently, US 10-year Treasury yields have surged past 5%, while initial jobless claims at 188,000 underscore persistent labor market resilience that could warrant further policy tightening. Geopolitical tensions are simultaneously escalating due to potential US military strikes on Iran and friction surrounding Cuba, propelling Brent crude toward $90 despite rising inventory data. In response, equities face severe valuation compression led by semiconductors, compounded by fresh US trade restrictions including copper tariffs and Chinese vehicle bans.",
+  "narrative": "Markets are ending 2026 in a risk-off state, driven by a combination of escalating geopolitical tensions in the Middle East and the Western Hemisphere, and a hawkish Federal Reserve. Investors are grappling with 10-year Treasury yields climbing above 5% as Fed officials signal further tightening to combat persistent inflation, which some now attribute to AI infrastructure spending. Equity indices are suffering from broad-based selling, with tech valuations under scrutiny and semiconductor stocks facing specific pressure. Meanwhile, crude oil prices are experiencing significant volatility, caught between the bullish impact of potential military strikes on Iran and bearish concerns over rising stockpiles. The market is increasingly demanding accountability and monetization from AI-heavy firms as liquidity thins heading into the new year.",
   "regime": "risk-off",
   "assets": {
     "Nasdaq": {
       "bias": "bearish",
-      "why": "Dani Burger notes tech shares are pacing year-end declines as markets digest higher yields, AI security threats, and decelerating earnings. Sarah Kunst warns of valuation overhangs and high cash burn rates, even as Dan Ives argues hyperscalers are mispriced opportunities."
+      "why": "The index is facing year-end declines as markets reassess AI valuations, semiconductor weakness, and the impact of rising rates on tech growth."
     },
     "S&P 500": {
       "bias": "bearish",
-      "why": "Dani Burger highlights that the index is closing out its worst fourth quarter since 2018 amid tighter financial conditions and yields above 5%. Cameron Dawson cautions that ongoing Fed tightening will force deeper valuation pullbacks, outweighing the optimistic single-digit 2027 gain outlook from Kevin Mahn and JoAnne Bianco."
+      "why": "The index is suffering from four consecutive days of losses and its weakest fourth quarter since 2018 due to tighter financial conditions and valuation headwinds."
     },
     "Gold": {
       "bias": "neutral",
       "why": "Gold was not covered in the provided notes."
     },
     "Oil": {
-      "bias": "mixed",
-      "why": "Guy Johnson reports crude is surging toward $90 per barrel due to imminent risks of US military strikes on Iran and Middle East disruptions. However, Bloomberg anchors observe downward pressure stemming from expanding stockpiles and projections of a 2.5 million barrel-per-day supply surplus in 2027."
+      "bias": "bullish",
+      "why": "Prices are surging toward $90/barrel due to heightened geopolitical risks and the threat of US military strikes on Iran, despite some conflicting reports on stockpile levels."
     }
   },
   "priced_in": [
-    "A higher-for-longer Fed interest rate path, including a 90% chance of a 25bps hike next month and two rate hikes by March 2027",
-    "Consensus expectation of 50% semiconductor earnings growth in 2027, followed by deceleration to 30% in 2028",
-    "Short-position building in oil markets despite elevated geopolitical risk premiums",
-    "Consensus that the labor market is currently not a primary source of inflation risk",
-    "Broad deceleration in corporate earnings growth for 2027 compared to 2026"
+    "Higher-for-longer interest rate path",
+    "Two additional Fed rate hikes by early 2027",
+    "10-year Treasury yield remaining elevated around 5%",
+    "Deceleration in earnings growth for 2027",
+    "Increased scrutiny on AI infrastructure spending"
   ],
   "debates": [
-    "Equity valuation resilience vs. Fed tightening: Cameron Dawson argues higher rates will force further equity multiples compression, while Kevin Mahn and JoAnne Bianco argue economic resilience will yield high single-digit equity gains in 2027.",
-    "Big Tech and AI trajectory: Sarah Kunst warns of heavy AI cash burn and regulatory headwinds, whereas Dan Ives sees oversold, mispriced opportunities in hyperscalers and software.",
-    "Oil market fundamentals vs. geopolitics: Guy Johnson highlights price spikes driven by potential strikes on Iran, whereas other commentators point to growing stockpiles and a 2027 projected supply overhang of 2.5 million bpd."
+    "Whether AI infrastructure spending is a productive growth driver or a new source of inflationary pressure",
+    "The sustainability of current AI-related capital expenditures versus the need for immediate monetization",
+    "Whether the labor market needs to soften to bring inflation down or if it remains a neutral factor"
   ],
   "watch_next": [
-    "January 1, 2027: US 15% tariff on refined copper imports takes effect",
-    "January 3, 2027: New US Congress takes office",
-    "Next week / January 2027: CES in Las Vegas featuring Nvidia product guidance, alongside hyperscalers updating guidance",
-    "Upcoming: Release of Tesla Q4 vehicle delivery figures (projected >481,000 units)",
-    "January 27, 2027: Senate Foreign Affairs Committee hearing",
-    "February 9, 2027: Congressional House hearing with CEOs of top AI labs on AI safety",
-    "March 19, 2027: US federal budget deadline"
+    "January 1: Implementation of 15% copper tariffs",
+    "January 2: New chip export restrictions",
+    "January 3: New US Congress sworn in",
+    "Next week: CES in Las Vegas",
+    "February 9: Congressional hearing on AI safety"
   ],
-  "generated_at": "2027-01-01T09:22:09Z",
+  "generated_at": "2027-01-01T09:28:35Z",
   "based_on": [
+    "ly0Wa9wtWzU",
     "0Kie_HsBPE0",
     "d8EfEBJF9d8",
     "54-zt86vOoA",
     "JU2a9g8xR-4"
   ],
-  "model": "gemini-3.8-flash"
+  "model": "gemini-3.1-flash-lite"
 }
